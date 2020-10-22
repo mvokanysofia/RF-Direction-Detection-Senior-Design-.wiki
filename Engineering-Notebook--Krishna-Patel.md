@@ -5,6 +5,16 @@
 *  > 9/22/2020: Spoke with Liu said we get the basic requirements written for the SRS there wasn't much because we have yet to receive the equipment.
 *  > 9/25/2020: Put the final touch-ups on the SRS document and uploaded it on GitHub also spoke with Butka to discuss further what needs to be done before October 5th, got the stepper motors from Sansa too so I can start working on that. 
 *  > 9/27/2020: Started working on the Stepping motor assembled the motor to the CNC shield which is attached to the Arduino Uno board, I've also have coded and uploaded the code onto the Arduino Board. It didn't work because there is no external 12V power supply to the CNC shield which is needed after doing some research. The Arduino board only provides 5 volts if we try to connect it directly to that power supply. Will need to find a 12-volt power supply.
-*  > 9/28/2020: Found a 12-volt power supply on Amazon and spoke with Sofia to get that ordered through Butka so we can get it as soon as possible. Doesn't seem like I'll get any sooner then 10/7/2020 which is past Butka's deadline but I'll speak to him about that issue. In the meantime I will look for another way to test the motor maybe one of the labs in Lehman will have something I can do. I speak with my team members and Liu about that tomorrow in the daily scrum meeting. 
+*  > 9/28/2020: Found a 12-volt power supply on Amazon and spoke with Sofia to get that ordered through Butka so we can get it as soon as possible. Doesn't seem like I'll get any sooner than 10/7/2020 which is past Butka's deadline but I'll speak to him about that issue. In the meantime, I will look for another way to test the motor maybe one of the labs in Lehman will have something I can do. I speak with my team members and Liu about that tomorrow in the daily scrum meeting. 
 *  > 9/29/2020: Created the SDD document where V1 is due on the first. 
+*  > 10/1/2020: Prepared and presented our first sprint demo. Had a meeting with Butka he said the power supply will be arriving on Monday 10/5.
+*  > 10/5/2020: Picked the power supply and the other antenna we ordered from Butka. Got the motor to start moving a couple degrees clockwise and counterclockwise.
+*  > 10/6/2020: Had our daily scrum meeting explained we got the stepping motor functional at this point.
+*  > 10/7/2020: Finished up the tasks Butka gave to me for the stepper motor it can now move clockwise, counterclockwise I have control over speed and direction. Met up with Robert and explained the code to him so he can have a good understanding of what is going on.
+*  > 10/8/2020: Demonstrated the stepping motor functionality in the daily scrum meeting.
+*  > 10/11/2020: Created a presentation to send to Butka about the stepping motor functionalities. 
+*  > 10/12/2020: Butka gave us our next steps which is recording the angle in realtime to the serial port. 
+*  > 10/14/2020: Handed over the stepping motor to Robert so I can focus on documentation since we were behind on that. 
+*  > 10/15/2020: Had 
+
 
