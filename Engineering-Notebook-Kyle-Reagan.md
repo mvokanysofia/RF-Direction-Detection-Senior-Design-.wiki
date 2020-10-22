@@ -17,3 +17,14 @@
 * Still no response from Dr. Rojas.
 * Used Keysight ADS to design bandpass filter centered around 915 MHz.
 * Tried looking into alternative antenna simulation software.
+
+10/12-10/19 (Sprint 2 Week 2)
+* Emailed Dr. Rojas again with no luck.
+* Justin sent me install files for another version of HFSS.
+* Simulations still not working. Error with MPI library.
+* Unsuccessfully tried troubleshooting HFSS.
+
+10/20-10/27 (Sprint 2 Week 3)
+* Standup meeting with Dr. Liu
+* Finally found out issue with HFSS is port error.
+* Disabling firewall and antivirus still doesn't fix issue.
