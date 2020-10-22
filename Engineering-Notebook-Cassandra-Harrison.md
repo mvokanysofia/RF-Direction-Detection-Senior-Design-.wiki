@@ -1,5 +1,7 @@
-Week of 9/21: Arranged a time to meet and grab the equipment from Dr.Butka. I distributed the equipment to each team member in our meeting while we all decided what tasks to begin.
+Week of 9/10: I researched possible computing platforms to begin the first sprint.
 
+Week of 9/21: Arranged a time to meet and grab the equipment from Dr.Butka. I distributed the equipment to each team member in our meeting while we all decided what tasks to begin. Since the radios work with the computing platform, Sofia and I decided to do our tasks together to maximize efficiency.
+ 
 Week of 9/28: I added some requirements to the SDS for the deadline this week. 
 
 Week of 10/5: Sofia and I were able to get the SDR to receive signals from WIKD 102.5, the campus radio station. The telemetry radios did not come with enough cables to have both connected at once. The radio status light says it is searching for the other radio , so I will try to find a similar cable and get them connected next week. I updated the tasks with the SDR and radios on ZenHub  to properly transition to the new sprint.
