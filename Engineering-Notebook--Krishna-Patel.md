@@ -15,6 +15,8 @@
 *  > 10/11/2020: Created a presentation to send to Butka about the stepping motor functionalities. 
 *  > 10/12/2020: Butka gave us our next steps which is recording the angle in realtime to the serial port. 
 *  > 10/14/2020: Handed over the stepping motor to Robert so I can focus on documentation since we were behind on that. 
-*  > 10/15/2020: Had 
+*  > 10/15/2020: Had our daily scrum meeting and spoke with Butka where he clarified the tasks he gave to us. We have to order a drone in the near future too. 
+*  > 10/20/2020: Had a meeting with my group to organize our tasks and come up with a plan of action. Scheduled another meeting to prepare for the sprint demo coming up soon.
+*  > 10/21/2020: Updated the SDD, asked my team members to send a list of details on what they are working on so it is easier to update the SDD. 
 
 
