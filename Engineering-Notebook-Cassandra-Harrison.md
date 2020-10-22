@@ -1,0 +1,9 @@
+Week of 9/21: Arranged a time to meet and grab the equipment from Dr.Butka. I distributed the equipment to each team member in our meeting while we all decided what tasks to begin.
+
+Week of 9/28: I added some requirements to the SDS for the deadline this week. 
+
+Week of 10/5: Sofia and I were able to get the SDR to receive signals from WIKD 102.5, the campus radio station. The telemetry radios did not come with enough cables to have both connected at once. The radio status light says it is searching for the other radio , so I will try to find a similar cable and get them connected next week. I updated the tasks with the SDR and radios on ZenHub  to properly transition to the new sprint.
+
+Week 10/12: Hooked up both Telemetry Radios using a spare cable I was able to find and got them to connect to each other. Was not able to have them transmit any isolated signals has recognized by the SDR. Met with Justin to get better guidance and he offered possible solutions. I was randomly COVID tested this week so it was cut short due to the quarantine.
+
+Week of 10/19—Using the signal generator in the RF lab to test the receiver will most likely not give us the results we need so we will order a second SDR to configure the communication between the Telemetry radios. During our meeting with Dr.Butka this week, we will speak with him about the proposed order and ensure we are proceeding in the correct direction.
