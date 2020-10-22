@@ -32,3 +32,6 @@ Will talk about
                -getting motor to rotate slower
                -Figuring out how to calculate the angle/display the angle
                -Rest of the team will talk about what they did
+
+10/22/20 
+Working on SRS
