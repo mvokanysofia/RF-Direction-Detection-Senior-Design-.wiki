@@ -18,5 +18,6 @@
 *  > 10/15/2020: Had our daily scrum meeting and spoke with Butka where he clarified the tasks he gave to us. We have to order a drone in the near future too. 
 *  > 10/20/2020: Had a meeting with my group to organize our tasks and come up with a plan of action. Scheduled another meeting to prepare for the sprint demo coming up soon.
 *  > 10/21/2020: Updated the SDD, asked my team members to send a list of details on what they are working on so it is easier to update the SDD. 
+*  > 10/22/2020: Had our daily SCRUM meeting and our weekly meeting with professor Butka where we discussed our next steps and current purchase order.
 *  > 10/26/2020: Received some sources from my team members updated the introduction and section 6 of the SDD
 
