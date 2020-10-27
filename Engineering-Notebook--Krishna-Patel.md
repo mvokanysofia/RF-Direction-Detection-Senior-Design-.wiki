@@ -8,7 +8,7 @@
 *  > 9/28/2020: Found a 12-volt power supply on Amazon and spoke with Sofia to get that ordered through Butka so we can get it as soon as possible. Doesn't seem like I'll get any sooner than 10/7/2020 which is past Butka's deadline but I'll speak to him about that issue. In the meantime, I will look for another way to test the motor maybe one of the labs in Lehman will have something I can do. I speak with my team members and Liu about that tomorrow in the daily scrum meeting. 
 *  > 9/29/2020: Created the SDD document where V1 is due on the first. 
 *  > 10/1/2020: Prepared and presented our first sprint demo. Had a meeting with Butka he said the power supply will be arriving on Monday 10/5.
-*  > 10/5/2020: Picked the power supply and the other antenna we ordered from Butka. Got the motor to start moving a couple degrees clockwise and counterclockwise.
+*  > 10/5/2020: Picked the power supply and the other antenna we ordered from Butka. Got the motor to start moving a couple of degrees clockwise and counterclockwise.
 *  > 10/6/2020: Had our daily scrum meeting explained we got the stepping motor functional at this point.
 *  > 10/7/2020: Finished up the tasks Butka gave to me for the stepper motor it can now move clockwise, counterclockwise I have control over speed and direction. Met up with Robert and explained the code to him so he can have a good understanding of what is going on.
 *  > 10/8/2020: Demonstrated the stepping motor functionality in the daily scrum meeting.
@@ -18,5 +18,5 @@
 *  > 10/15/2020: Had our daily scrum meeting and spoke with Butka where he clarified the tasks he gave to us. We have to order a drone in the near future too. 
 *  > 10/20/2020: Had a meeting with my group to organize our tasks and come up with a plan of action. Scheduled another meeting to prepare for the sprint demo coming up soon.
 *  > 10/21/2020: Updated the SDD, asked my team members to send a list of details on what they are working on so it is easier to update the SDD. 
-
+*  > 10/26/2020: Received some sources from my team members updated the introduction and section 6 of the SDD
 
