@@ -28,5 +28,6 @@
 * Standup meeting with Dr. Liu
 * Finally found out issue with HFSS is port error.
 * Disabling firewall and antivirus still doesn't fix issue.
+* Begin research into Mission Planner software
 * Dr. Rojas sent me videos covering antenna basics as well as the install files for new version of HFSS.
 * Still run into previous issue. Will have to get access to RF lab to run simulations.
