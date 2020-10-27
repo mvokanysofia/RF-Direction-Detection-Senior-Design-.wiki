@@ -28,3 +28,4 @@
 * Standup meeting with Dr. Liu
 * Finally found out issue with HFSS is port error.
 * Disabling firewall and antivirus still doesn't fix issue.
+* Dr. Rojas sent me videos covering antenna basics as well as the install files for new version of HFSS.
