@@ -13,11 +13,12 @@
 *  > 10/7/2020: Finished up the tasks Butka gave to me for the stepper motor it can now move clockwise, counterclockwise I have control over speed and direction. Met up with Robert and explained the code to him so he can have a good understanding of what is going on.
 *  > 10/8/2020: Demonstrated the stepping motor functionality in the daily scrum meeting.
 *  > 10/11/2020: Created a presentation to send to Butka about the stepping motor functionalities. 
-*  > 10/12/2020: Butka gave us our next steps which is recording the angle in realtime to the serial port. 
+*  > 10/12/2020: Butka gave us our next steps which is recording the angle in real-time to the serial port. 
 *  > 10/14/2020: Handed over the stepping motor to Robert so I can focus on documentation since we were behind on that. 
 *  > 10/15/2020: Had our daily scrum meeting and spoke with Butka where he clarified the tasks he gave to us. We have to order a drone in the near future too. 
 *  > 10/20/2020: Had a meeting with my group to organize our tasks and come up with a plan of action. Scheduled another meeting to prepare for the sprint demo coming up soon.
 *  > 10/21/2020: Updated the SDD, asked my team members to send a list of details on what they are working on so it is easier to update the SDD. 
 *  > 10/22/2020: Had our daily SCRUM meeting and our weekly meeting with professor Butka where we discussed our next steps and current purchase order.
-*  > 10/26/2020: Received some sources from my team members updated the introduction and section 6 of the SDD
+*  > 10/26/2020: Received some sources from my team members updated the introduction and section 6 of the SDD.
+*  > 10/27/2020: Filled out peer evaluations this morning along with sections 2 and 3 in the SDD. Having our daily scrum meeting this afternoon. 
 
