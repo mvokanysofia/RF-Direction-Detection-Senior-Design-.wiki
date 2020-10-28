@@ -7,10 +7,25 @@ Engineering logbook
 •	Kyle is doing research on how to design, simulate the loop antenna for our prototype 
 •	Krishna and Robert work with the stepper motors and the Arduino, to make the rotating platform for our antenna. 
 -	Week 09/26 – 09/30: Group Krishna and Robert as well as Kyle realized that they needed more supplies, so I submitted a new purchase request for a power supply and a diamond antenna. Installed the SDR software package on my computer and started playing around with it: No readings so far. 
--	Week 10/01 – 10/05: Got a spectrum reading with one of the antennas that we ordered in our first purchase request. Was able to see a clear peak on the radio spectrum for the radio station WIKD at 102.5 FM. Cassandra and I attempted to connect the telemetry radios together but we realized that the kit we had did not provide two USB cables so we could not connect them to each other. The transmitter shows that it is actively seeking another radio to connect to. 
--	Week 10/05 – 10/09: Cassandra and I were able to get the telemetry radios to connect to each other, but there is no data transfer according to the spectrum shown through the diamond antenna hooked up to the SDR. The LEDs on the telemetry radios show that the radios are connected but there is no data to transfer. 
--	Week 10/12 – 10/16: Met with Justin as a group to get more guidance on how to get the radios to communicate. He suggested using the signal generator in the WiDE lab but we discussed this possibility with our customer and he rather have us use a pix hawk for the data transfer, did research on pix hawk and how to use it for data transfer inside of a telemetry radio. 
-- 10/22: Send out pix hawk suggestions to customer Dr Butka and waiting for purchase. Set up team meeting on 10/20/2020 to discuss nect steps and need for support from other members while I am waiting for the new pieces. 
+-	10/02/2020: 
+Got a spectrum reading with one of the antennas that we ordered in our first purchase request. Was able to see a clear peak on the radio spectrum for the radio station WIKD at 102.5 FM. 
+-   10/05/2020: 
+Cassandra and I attempted to connect the telemetry radios together but we realized that the kit we had did not provide two USB cables so we could not connect them to each other. The transmitter shows that it is actively seeking another radio to connect to. 
+-	10/06/2020: C
+assandra and I were able to get the telemetry radios to connect to each other, but there is no data transfer according to the spectrum shown through the diamond antenna hooked up to the SDR. The LEDs on the telemetry radios show that the radios are connected but there is no data to transfer. 
+-	10/14/2020: 
+Met with Justin as a group to get more guidance on how to get the radios to communicate. He suggested using the signal generator in the WiDE lab. 
+- 10/16/2020: 
+We discussed this possibility of using Signal generator with our customer and he rather have us use a pix hawk for the data transfer, did research on pix hawk and how to use it for data transfer inside of a telemetry radio. 
+
+- 10/22/2020: Send out pix hawk suggestions to customer Dr Butka and waiting for purchase. 
+Set up team meeting on 10/20/2020 to discuss nect steps and need for support from other members while I am waiting for the new pieces. 
 Meeting with Dr Butka and we discussed buying a GPS to connect onto the Pix hawk. Exploring the possibility of creating a bandwidth filter at 915 MHz to isolate our signal. 
-- 10/26/2020 : I met with Dr Butka to get a spare Pix hawk he had into his office to start playing with it a bit.Met with Cassandra to get the telemetry radios and start looking at the different pieces needed to connect the radios with each other. Software that we will use to track our Pix Hawk : Mission Planner. 
-Downloaded Mission Planner. 
+- 10/26/2020 : 
+I met with Dr Butka to get a spare Pix hawk he had into his office to start playing with it a bit.
+Met with Cassandra to get the telemetry radios and start looking at the different pieces needed to connect the radios with each other. Software that we will use to track our Pix Hawk : Mission Planner. 
+Downloaded Mission Planner but having a hard time opening it on my computer. 
+-10/27/2020: Connected the Pix Hawk to the transmitting radio. Connected the receiving radio to laptop. Radios are blinking red : data is being transfered. 
+- 10/28/2020 :
+ Filled up a new purchase request with a GPS, a new Pix hawk, SMA cables and a cable stripping tool. 
+Worked on the Powerpoint presentation for the Sprint Demo 
