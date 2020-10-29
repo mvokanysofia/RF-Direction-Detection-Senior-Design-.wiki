@@ -29,3 +29,7 @@ Downloaded Mission Planner but having a hard time opening it on my computer.
 - 10/28/2020 :
  Filled up a new purchase request with a GPS, a new Pix hawk, SMA cables and a cable stripping tool. 
 Worked on the Powerpoint presentation for the Sprint Demo 
+Worked with the set up ( telemetry radios, Pix hawk, SDR and diamond antenna) to get data spectrum. It seems like the more time I let the radios communicate with each other, the better the spectrum becomes. 
+-10/29/2020: 
+Continued refining the PowerPoint presentation on Google slides and added videos and pictures of the set up from yesterday. 
+Still working with the same set up to understand the spectrum. Data only seen at 915 MHz and around it but, it seems like the spectrum is different compared to the one I had yesterday. Realized that depending on which telemetry radio is on first, teh data transfer is different. Still trying to figure out what factor affects the spectrum. 
