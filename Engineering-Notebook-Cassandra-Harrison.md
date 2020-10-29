@@ -10,4 +10,4 @@ Week 10/12: Hooked up both Telemetry Radios using a spare cable I was able to fi
 
 Week of 10/19:Using the signal generator in the RF lab to test the receiver will most likely not give us the results we need so we will order a second SDR to configure the communication between the Telemetry radios. During our meeting with Dr.Butka this week, we will speak with him about the proposed order and ensure we are proceeding in the correct direction.
 
-Week of 10/26: Met with Sofia to examine the Pixhawk device we received from Dr.Butka. I did some research on its capabilities and how to use to use it. We are meeting to text it with the telemetry radios and SDR after the meeting with Dr.Liu today.
+Week of 10/26: Met with Sofia to examine the Pixhawk device we received from Dr.Butka. I did some research on its capabilities and how to use to use it. We are meeting to test it with the telemetry radios and SDR on 10/27. The connection with Pixhawk was successful so now I am researching Mission Planner to better understand how to use it. I added some information about the radios and SDR configuration to the slides we are presenting for our Sprint Demo today.
