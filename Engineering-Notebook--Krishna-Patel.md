@@ -20,5 +20,7 @@
 *  > 10/21/2020: Updated the SDD, asked my team members to send a list of details on what they are working on so it is easier to update the SDD. 
 *  > 10/22/2020: Had our daily SCRUM meeting and our weekly meeting with professor Butka where we discussed our next steps and current purchase order.
 *  > 10/26/2020: Received some sources from my team members updated the introduction and section 6 of the SDD.
-*  > 10/27/2020: Filled out peer evaluations this morning along with sections 2 and 3 in the SDD. Having our daily scrum meeting this afternoon. 
+*  > 10/27/2020: Filled out peer evaluations this morning along with sections 2 and 3 in the SDD. Having our daily scrum meeting this afternoon. Had a group meeting at 4 p.m. discussed sprint demo prep.
+*  > 10/28/2020: Created my slides for the Sprint 2 demo. Updated sections 4 and 5 in the SDD.
+*  > 10/29/2020: Sprint 2 demo presentation, turned in V@ of the SRS and SDD. Meeting with Butka to show progress. 
 
