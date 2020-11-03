@@ -33,3 +33,6 @@ Worked with the set up ( telemetry radios, Pix hawk, SDR and diamond antenna) to
 -10/29/2020: 
 Continued refining the PowerPoint presentation on Google slides and added videos and pictures of the set up from yesterday. 
 Still working with the same set up to understand the spectrum. Data only seen at 915 MHz and around it but, it seems like the spectrum is different compared to the one I had yesterday. Realized that depending on which telemetry radio is on first, teh data transfer is different. Still trying to figure out what factor affects the spectrum. 
+Met with Dr Butka for updates after the end of Sprint 2. Waiting for purchase order to come. 
+-11/3/2020: 
+Mission planner is not working on my computer, so I have to uninstall and reinstall. Working with Cassandra to figure out how to launch the software since it keeps crashing on my end. 
