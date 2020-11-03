@@ -12,4 +12,4 @@ Week of 10/19:Using the signal generator in the RF lab to test the receiver will
 
 Week of 10/26: Met with Sofia to examine the Pixhawk device we received from Dr.Butka. I did some research on its capabilities and how to use to use it. We are meeting to test it with the telemetry radios and SDR on 10/27. The connection with Pixhawk was successful so now I am researching Mission Planner to better understand how to use it. I added some information about the radios and SDR configuration to the slides we are presenting for our Sprint Demo today.
 
-Week of 11/3: I downloaded Mission Planner to use with Pixhawk but the program cannot run without having an error and freezing. I'm going to look into possible fixes but I'm worried this program isn't viable since it won't close or display the error properly. I have to use task manager to even close it.
+Week of 11/3: I downloaded Mission Planner to use with Pixhawk. It took some time to get it to boot properly but I finally got it to go to the main interface. I'll meet up with Sofia to use it in collaboration with our current setup.
