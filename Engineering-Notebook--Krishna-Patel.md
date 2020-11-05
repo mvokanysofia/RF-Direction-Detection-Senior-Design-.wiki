@@ -24,6 +24,6 @@
 *  > 10/28/2020: Created my slides for the Sprint 2 demo. Updated sections 4 and 5 in the SDD.
 *  > 10/29/2020: Sprint 2 demo presentation, turned in V2 of the SRS and SDD. Meeting with Butka to show progress. 
 *  > 11/3/2020: Created original Test Plan document and shared it with my teammates. Discuss the final steps for the last sprint with the team and update the sprint backlog. Also having Daily Scrum meeting with Dr. Liu.
-*  > 11/5/2020: Brainstormed ideas on how to attach the antenna to the stepping motor. Having a daily scrum meeting with Liu. Having a meeting with Butka later today to discuss updates. Got the stepping motor from Robert and will start working on how to stop the motor manually. 
+*  > 11/5/2020: Brainstormed ideas on how to attach the antenna to the stepping motor. Having a daily scrum meeting with Liu. Having a meeting with Butka later today to discuss updates. Got the stepping motor from Robert and will start working on how to stop the motor manually. Updated sprint and product backlog with my team today. 
 
 
