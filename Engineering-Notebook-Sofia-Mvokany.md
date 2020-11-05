@@ -11,8 +11,8 @@ Engineering logbook
 Got a spectrum reading with one of the antennas that we ordered in our first purchase request. Was able to see a clear peak on the radio spectrum for the radio station WIKD at 102.5 FM. 
 -   10/05/2020: 
 Cassandra and I attempted to connect the telemetry radios together but we realized that the kit we had did not provide two USB cables so we could not connect them to each other. The transmitter shows that it is actively seeking another radio to connect to. 
--	10/06/2020: C
-assandra and I were able to get the telemetry radios to connect to each other, but there is no data transfer according to the spectrum shown through the diamond antenna hooked up to the SDR. The LEDs on the telemetry radios show that the radios are connected but there is no data to transfer. 
+-	10/06/2020:
+ Cassandra and I were able to get the telemetry radios to connect to each other, but there is no data transfer according to the spectrum shown through the diamond antenna hooked up to the SDR. The LEDs on the telemetry radios show that the radios are connected but there is no data to transfer. 
 -	10/14/2020: 
 Met with Justin as a group to get more guidance on how to get the radios to communicate. He suggested using the signal generator in the WiDE lab. 
 - 10/16/2020: 
@@ -36,3 +36,5 @@ Still working with the same set up to understand the spectrum. Data only seen at
 Met with Dr Butka for updates after the end of Sprint 2. Waiting for purchase order to come. 
 -11/3/2020: 
 Mission planner is not working on my computer, so I have to uninstall and reinstall. Working with Cassandra to figure out how to launch the software since it keeps crashing on my end. 
+-11/5/2020: 
+Connected the pixhawk to Missplanner and able to record the flight parameters of the pixhawk(the groundspeed, altitude, yaw, vertical speed). 
