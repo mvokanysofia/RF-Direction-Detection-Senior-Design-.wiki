@@ -42,4 +42,5 @@ Will talk about
 
 11/3/20 Sprint 3 start
 
-11/5/20 Met with the group to go over everything and add to the Sprint backlog/in progress tasks
+11/5/20 Met with the group to go over everything. Brainstorming ways to have the antenna on the motor, how to get the motor to not twist the cable.
+Need to find way to have motor stop at certain points to get the angle and signal strength. 
