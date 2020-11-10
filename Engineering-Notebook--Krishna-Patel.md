@@ -25,5 +25,7 @@
 *  > 10/29/2020: Sprint 2 demo presentation, turned in V2 of the SRS and SDD. Meeting with Butka to show progress. 
 *  > 11/3/2020: Created original Test Plan document and shared it with my teammates. Discuss the final steps for the last sprint with the team and update the sprint backlog. Also having Daily Scrum meeting with Dr. Liu.
 *  > 11/5/2020: Brainstormed ideas on how to attach the antenna to the stepping motor. Having a daily scrum meeting with Liu. Having a meeting with Butka later today to discuss updates. Got the stepping motor from Robert and will start working on how to stop the motor manually. Updated sprint and product backlog with my team today. 
+*  > 11/9/2020: Updated Test Plan documents add test cases for the rotating mechanism in the usability and functional scope sections of the document. Edited the Arduino code to move 180 degrees (3200 steps) clockwise and counterclockwise. Wired/hooked up the end stop switch to the CNC board. Tested the end stop switch but it did not work. Will attempt again tomorrow I'm assuming something in the code needs to be changed or added, because from what I could find the only way to control it is through GRBL and we are not using that. 
+* > 11/10/2020: Uploaded Test plan V1 to github, having our daily scrum meeting to talk about the SRS and SDD documents and what needs to be fixed in those documents. In our group meeting we will discuss ways to assemble all the different aspects of the system together to show Dr. Butka a working prototype and to see if he has any suggestions.   
 
 
