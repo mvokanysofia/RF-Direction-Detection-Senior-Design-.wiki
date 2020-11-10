@@ -45,6 +45,13 @@ Will talk about
 11/5/20 Met with the group to go over everything. Brainstorming ways to have the antenna on the motor, how to get the motor to not twist the cable.
 Need to find way to have motor stop at certain points to get the angle and signal strength. Gave motor to Krishna.
 
+Brainstorming
+-for attaching motor and antenna, could be very basic like a wood block on top of the motor and the antenna attached to the block. 
+-there may be a way to sort of screw on the antenna
+-for stopping the motor at certain points, could have it move X degrees then wait for maybe 5 seconds to look at the angle and the signal strength, then move on
+-Or if there is a button/switch, have it move when on or pressed
+
 11/9/20 
 -Added to SRS, having trouble with User classes, User interfaces, and stakeholders (seems to be repeating a lot of stuff)
 -Will need others to help with External Interface Requirements
+-Added motor angle test to test plan doc
