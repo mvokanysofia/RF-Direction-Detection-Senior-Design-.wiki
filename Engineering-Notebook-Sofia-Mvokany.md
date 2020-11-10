@@ -39,3 +39,7 @@ Met with Dr Butka for updates after the end of Sprint 2. Waiting for purchase or
 Mission planner is not working on my computer, so I have to uninstall and reinstall. Working with Cassandra to figure out how to launch the software since it keeps crashing on my end. 
 -11/5/2020: 
 Connected the pixhawk to Missplanner and able to record the flight parameters of the pixhawk(the groundspeed, altitude, yaw, vertical speed). 
+-11/10/2020: 
+Mission planner failed on my computer so I had to uninstall and reinstall it. 
+Watching tutorials on how to navigate Mission planner 
+Watching tutorials on how to analyze and collect data from Airspy 
