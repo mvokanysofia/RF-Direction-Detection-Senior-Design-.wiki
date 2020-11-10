@@ -43,3 +43,4 @@
 * Not the coax cable we had intended. Inner conductor (intended for the antenna) is comprised of twisted wires instead of solid wire.
 * Received capacitors for impedance matching in antenna.
 * Placed order for solid copper cable to make antenna.
+* Cable came in. Made 2 prototype loop antennas (.1 lambda and .2 lambda), and they both appear to work. Still needs to be tested with pixhawk device.
