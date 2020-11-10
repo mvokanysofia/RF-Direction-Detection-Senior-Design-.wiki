@@ -37,3 +37,9 @@
 * Reviewed testing procedure to determine range measurement
 * Waiting to pick up cable from Dr. Butka
 * Ordered tools to create antenna
+
+11/6-11/12 (Sprint 3 Week 2)
+* Received coax cable from Dr. Butka as well as tools to make antenna
+* Not the coax cable we had intended. Inner conductor (intended for the antenna) is comprised of twisted wires instead of solid wire.
+* Received capacitors for impedance matching in antenna.
+* Placed order for solid copper cable to make antenna.
