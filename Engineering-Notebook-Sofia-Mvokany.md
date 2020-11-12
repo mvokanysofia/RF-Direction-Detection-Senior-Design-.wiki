@@ -43,3 +43,6 @@ Connected the pixhawk to Missplanner and able to record the flight parameters of
 Mission planner failed on my computer so I had to uninstall and reinstall it. 
 Watching tutorials on how to navigate Mission planner 
 Watching tutorials on how to analyze and collect data from Airspy 
+-11/11/2020: 
+- Airspy: Using the RTL-SDR and the diamond antenna. 
+ Out of town so used a radio station around me to analyze signals. Using Airspy, I was able to find a radio station, listen to the picked up signal using the WFM function. I was able to widthen and tighten the bandwidth of the signal, offset and range the signals to see what channels exactly are occupied by the signal. I am able to see clearly what frequencies the data occupies and what the data holds. 
