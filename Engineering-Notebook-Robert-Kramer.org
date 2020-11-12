@@ -55,3 +55,11 @@ Brainstorming
 -Added to SRS, having trouble with User classes, User interfaces, and stakeholders (seems to be repeating a lot of stuff)
 -Will need others to help with External Interface Requirements
 -Added motor angle test to test plan doc
+
+11/12/20
+-worked with Krishna on the motor
+-it can now turn 180 and back while updating the angle the entire time
+-unable to stop the motor with a button or switch so need to come up with solution
+-can have the motor stop for several seconds every ~10 degrees or so
+-Will give enough time to look at the signal and determine if it's what we're looking for
+-Don't know of any other way that wouldn't require buying a switch and trying to see if it works
