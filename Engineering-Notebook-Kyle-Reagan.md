@@ -45,5 +45,6 @@
 * Placed order for solid copper cable to make antenna.
 * Cable came in. Made 2 prototype loop antennas (.1 lambda and .2 lambda), and they both appear to work. Still needs to be tested with pixhawk device.
 * SDR now has issue connecting to computer (device not recognized)
-* After google and troubleshooting, everything is pointing to a device error with the SDR
+* Troubleshooting included uninstalling and _attempting_ to reinstall driver which failed, trying on different USB ports, and trying on another PC.
+None work, indicating very likely hardware issue with the dongle.
 * Placed order for new SDR.
