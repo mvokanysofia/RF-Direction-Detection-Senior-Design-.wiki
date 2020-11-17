@@ -46,3 +46,7 @@ Watching tutorials on how to analyze and collect data from Airspy
 -11/11/2020: 
 - Airspy: Using the RTL-SDR and the diamond antenna. 
  Out of town so used a radio station around me to analyze signals. Using Airspy, I was able to find a radio station, listen to the picked up signal using the WFM function. I was able to widthen and tighten the bandwidth of the signal, offset and range the signals to see what channels exactly are occupied by the signal. I am able to see clearly what frequencies the data occupies and what the data holds. 
+11/16/2020: 
+Met in person with the team to assemble the prototype. Printed platform, loop antenna and stepper motor. 
+Connected the pix hawk and the telemetry radios. We are able to track the Pix hawk flight pattern when connected to a different computer.
+We tested  the loop antenna using the SDR and the frequency hops around a lot. The signal is captured but is much weaker than we expected. We can see a consistent train of data being exchanged at 918 MHz when both radios are on. While rotating the antenna, the frequencies read between -53 dB and -60 dB. The highest measure (-53dB) seems to be registered around when the antenna is aligned with the telemetry radios but we are going to make some more testing to confirm this hypothesis.  
