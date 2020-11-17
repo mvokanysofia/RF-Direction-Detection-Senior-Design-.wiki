@@ -63,3 +63,25 @@ Brainstorming
 -can have the motor stop for several seconds every ~10 degrees or so
 -Will give enough time to look at the signal and determine if it's what we're looking for
 -Don't know of any other way that wouldn't require buying a switch and trying to see if it works
+
+11/13/20
+-met with everyone
+-worked on ways to put everything together
+-possible solutions: just tape it, 3D modeled thing, legos
+-Kyle 3D modeled part of an antenna attacher thing and will be finishing it later today
+-My friend has a 3D printer, will get it printed this weekend
+
+11/15/20
+-Got the part printed
+-took 2 prints to get it to print properly
+-part is kinda fragile, but parts that break off can easily be glued back on
+
+11/16/20
+-Met with the group to assemble the prototype
+-part didn't quite fit on the motor
+-will try drilling a bigger hole into the bottom, but for now, it's just taped on
+-Antenna is taped to the sides of the part, will be glued to look better in the future
+-prototype can pick up a signal and rotates
+-Will need to solder the wires that connect the power supply to the arduino board on to their respective parts because they keep coming off
+-Met with customer, Dr. Butka, for a prototype demo, was able to show a functioning prototype
+-Feedback: make sure the characteristics for the loop antenna are correct, see if there may be a way to get the test signal to not frequency jump (makes it harder to test)
