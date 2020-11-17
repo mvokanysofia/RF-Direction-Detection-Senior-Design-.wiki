@@ -48,3 +48,13 @@
 * Troubleshooting included uninstalling and _attempting_ to reinstall driver which failed, trying on different USB ports, and trying on another PC.
 None work, indicating very likely hardware issue with the dongle.
 * Placed order for new SDR.
+
+11/13-11/19 (Sprint 3 Week 3)
+* SDR and coax cables for new antenna arrived
+* Used AutoCAD to construct a platform for connecting the motor to the antenna
+* Connecting coax cable to bare wire antenna produced a non-functioning antenna
+* Simple wire connected to antenna worked. Picks up FM radio frequencies and gain changes with direction
+* 3D printed platform was slightly too small (possibly due to printer resolution)
+* Antenna taped to platform to rotate with motor
+* Demo with Dr. Butka
+* Picks up Pixhawk signal intermittently with issues due to frequency hopping
