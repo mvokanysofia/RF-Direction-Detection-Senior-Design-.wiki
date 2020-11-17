@@ -1,12 +1,12 @@
 Engineering logbook 
 
--	Week 09/07 – 09/11: Created the initial product backlog and was chosen Scrum Master for the RF team 1 DOA team 
--	Week 09/12 – 09/16: Submitted first purchase order with the RTL-SDR dongle, diverse antennas to test, a full kit of motors, Arduino board, Telemetry radios, 
--	Week 09/19 – 09/23: organized a meeting with the team to exchange the purchased supplies and split the project into three big groups: 
+-	09/08/2020: Created the initial product backlog and was chosen Scrum Master for the RF team 1 DOA team 
+-       09/14/2020: Submitted first purchase order with the RTL-SDR dongle, diverse antennas to test, a full kit of motors, Arduino board, Telemetry radios, 
+-	09/24/2020: organized a meeting with the team to exchange the purchased supplies and split the project into three big groups: 
 •	Sofia and Cassandra work with the SDR and the telemetry radios: The goal is to have the transmitter and receiver communicate and be able to see the spectrum using the SDR
 •	Kyle is doing research on how to design, simulate the loop antenna for our prototype 
 •	Krishna and Robert work with the stepper motors and the Arduino, to make the rotating platform for our antenna. 
--	Week 09/26 – 09/30: Group Krishna and Robert as well as Kyle realized that they needed more supplies, so I submitted a new purchase request for a power supply and a diamond antenna. Installed the SDR software package on my computer and started playing around with it: No readings so far. 
+-	 09/28/2020: Group Krishna and Robert as well as Kyle realized that they needed more supplies, so I submitted a new purchase request for a power supply and a diamond antenna. Installed the SDR software package on my computer and started playing around with it: No readings so far. 
 -	10/02/2020: 
 Got a spectrum reading with one of the antennas that we ordered in our first purchase request. Was able to see a clear peak on the radio spectrum for the radio station WIKD at 102.5 FM. 
 -   10/05/2020: 
