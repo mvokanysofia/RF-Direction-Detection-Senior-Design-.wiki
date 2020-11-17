@@ -19,3 +19,5 @@ Week of 11/3: I downloaded Mission Planner to use with Pixhawk. It took some tim
 11/12: I was able to get the Mission Planner to connect better. Once Kyle debugs his SDR setup I'll test it using Mission Planner for him. We are looking to meet as a group this weekend to integrate the prototype.
                  
 11/13: We met as a group today to see what work we needed to do for integrating the prototype on Monday. I fixed some formatting in the SRS and looked over it for things to add later.
+
+11/16: As a team we met at 10am to practice our demo and work out any issues. We demoed our project to Dr.Butka at 3:30.
