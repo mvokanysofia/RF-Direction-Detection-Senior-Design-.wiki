@@ -50,3 +50,6 @@ Watching tutorials on how to analyze and collect data from Airspy
 Met in person with the team to assemble the prototype. Printed platform, loop antenna and stepper motor. 
 Connected the pix hawk and the telemetry radios. We are able to track the Pix hawk flight pattern when connected to a different computer.
 We tested  the loop antenna using the SDR and the frequency hops around a lot. The signal is captured but is much weaker than we expected. We can see a consistent train of data being exchanged at 918 MHz when both radios are on. While rotating the antenna, the frequencies read between -53 dB and -60 dB. The highest measure (-53dB) seems to be registered around when the antenna is aligned with the telemetry radios but we are going to make some more testing to confirm this hypothesis.  
+11/19/2020: 
+- Run the data transfer experiment outside with Cassandra and was able to have an accurate geographical location for our pix hawk.
+- Doing research on how to disable the frequency hopping on Airspy. 
