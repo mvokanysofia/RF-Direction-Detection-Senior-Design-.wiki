@@ -58,3 +58,4 @@ None work, indicating very likely hardware issue with the dongle.
 * Antenna taped to platform to rotate with motor
 * Demo with Dr. Butka
 * Picks up Pixhawk signal intermittently with issues due to frequency hopping
+* Developed a new antenna for 918 MHz
