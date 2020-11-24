@@ -23,3 +23,5 @@ Week of 11/3: I downloaded Mission Planner to use with Pixhawk. It took some tim
 11/16: As a team we met at 10am to practice our demo and work out any issues. We demoed our project to Dr.Butka at 3:30pm.
 
 11/19: Met with Sofia to run the pixhawk experiment with GPS outside. It connected successfully and I was able to trace out a predicted flight path. I captured the output and will look at putting it into our final documentation. I emailed Dr.Butka today to get some of his input on what capabilities he would like to see from the computing platform before I begin developing the code.
+
+11/23: I never received an email response from Dr.Butka, but that is fine, converting the computing platform can be started in Spring since it still needs work for planning. Since the drone simulation and the SDRs are working fine for the prototype, I'll just be working on documentation to get it prepared for the deadline. 
