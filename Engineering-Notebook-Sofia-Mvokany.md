@@ -53,3 +53,6 @@ We tested  the loop antenna using the SDR and the frequency hops around a lot. T
 11/19/2020: 
 - Run the data transfer experiment outside with Cassandra and was able to have an accurate geographical location for our pix hawk.
 - Doing research on how to disable the frequency hopping on Airspy. 
+
+11/24/20202: 
+-Research on decoding the Airspy audio files and data spectrum. Can use DSD+ to get a real time export of the data being listened to through Airspy. 
