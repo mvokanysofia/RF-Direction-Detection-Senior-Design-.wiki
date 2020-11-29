@@ -26,4 +26,4 @@ Week of 11/3: I downloaded Mission Planner to use with Pixhawk. It took some tim
 
 11/23: I never received an email response from Dr.Butka, but that is fine, converting the computing platform can be started in Spring since it still needs work for planning. Since the drone simulation and the SDRs are working fine for the prototype, my primary focus will be finishing the documentation for the deadline on the 30th. This week has been a little strange because of thanksgiving obligations, but I'll be sure to get all of the work done around events.
 
-11/29: I updated the Mission Planner input and output parts of the SDD to include pictures and more detailed descriptions of Mission planner.
+11/29: I updated the Mission Planner input and output parts of the SDD to include pictures and more detailed descriptions of Mission planner. I modified the SRS to have better requirements out of the current Mission Planner capabilities. I updated the wording of the mission planner portion of the test document and moved it to a more applicable location.
