@@ -1,105 +1,108 @@
-* 9/22/20 So far, haven't done too much. Have gone over the product backlog and met with the customer and product owner. Been dealing with personal issues the last few weeks and the team has been great and covering for me. 
+9/22/20 So far, haven't done too much. Have gone over the product backlog and met with the customer and product owner. Been dealing with personal issues the last few weeks and the team has been great and covering for me. 
 
-* 9/25/20 Added to the SRS document
+9/25/20 Added to the SRS document
 
-* 10/7/20 Worked with Krishna to get the motor working
-* 	- It turns 360 constantly
-* 	- Turns 360 then reverse
-* 	- Turns 180 then reverse
-* 	- Takes tiny steps
-* 	- Takes small step then reversed
-* 	- Capacitor heats up really fast, so can't use it for too long
+10/7/20 Worked with Krishna to get the motor working
+	- It turns 360 constantly
+ 	- Turns 360 then reverse
+	- Turns 180 then reverse
+	- Takes tiny steps
+	- Takes small step then reversed
+	- Capacitor heats up really fast, so can't use it for too long
 
-* 10/14/20 Got motor from Krishna
-* 	- Need to get the motor to output the angle, and slow down its rotation speed
-* 	- Downloaded Arduino IDE to work on it
+10/14/20 Got motor from Krishna
+	- Need to get the motor to output the angle, and slow down its rotation speed
+	- Downloaded Arduino IDE to work on it
 
-* 10/20/20 Worked on motor
-* 	- Used base code that Krishna and I made earlier
-* 	- Was able to get the rotation speed down by changing one variable
-* 	- Will be very easy to change in the future if needed to spin faster or slower
-* 	- Figuring out the angle was tougher
-* 	- 6400 steps is 360 degrees
-*         - 1 step is 0.05625 degrees
-* 	- 1 degree is 17.7778 steps
-* 	- Have it spin at 17.7778 steps with no delay
-* 	- Takes angle after every completion of steps
-* 	- Multiplies "steps" by 0.05625 to get degree
-*         - Adds result to angle
-* 	- Once it reaches 360, it will reset the angle
-* 	- If we have it rotate in the other direction, changes will need to be made for recording the angle
+10/20/20 Worked on motor
+ 	- Used base code that Krishna and I made earlier
+ 	- Was able to get the rotation speed down by changing one variable
+	- Will be very easy to change in the future if needed to spin faster or slower
+	- Figuring out the angle was tougher
+	- 6400 steps is 360 degrees
+        - 1 step is 0.05625 degrees
+	- 1 degree is 17.7778 steps
+	- Have it spin at 17.7778 steps with no delay
+	- Takes angle after every completion of steps
+	- Multiplies "steps" by 0.05625 to get degree
+        - Adds result to angle
+	- Once it reaches 360, it will reset the angle
+	- If we have it rotate in the other direction, changes will need to be made for recording the angle
 
-* 10/20/20 Standup Meeting
-* -getting motor to rotate slower
-* -Figuring out how to calculate the angle/display the angle
+10/20/20 Standup Meeting
+	-getting motor to rotate slower
+	-Figuring out how to calculate the angle/display the angle
 
-* 10/22/20 Working on SRS
-* -difficult to add a lot since I'm only working on one part of the project
+10/22/20 Working on SRS
+	-difficult to add a lot since I'm only working on one part of the project
 
-* 10/27/20 Working on SRS
-* -Will need others to add their part specific details (i.e. antenna and pixhawk)
+10/27/20 Working on SRS
+	-Will need others to add their part specific details (i.e. antenna and pixhawk)
 
-* 10/28/20 Added to sprint demo/worked with group on presentation
+10/28/20 Added to sprint demo/worked with group on presentation
 
-* 10/29/20 Sprint Demo
+10/29/20 Sprint Demo
 
-* 11/3/20 Sprint 3 start
+11/3/20 Sprint 3 start
+	-group talked about what to add to the sprint backlog and what we needed to accomplish this sprint
+	-basically just a lot of polishing and finishing touches
+	-then in the end putting it all together as one final protoype/product
 
-* 11/5/20 
-* -Met with the group to go over everything
-* -Brainstorming ways to have the antenna on the motor
-* -how to get the motor to not twist the cable
-* -Need to find a way to have the motor stop at certain points to get the angle and signal strength
-* -Gave motor to Krishna
+11/5/20 
+	-Met with the group to go over everything
+	-Brainstorming ways to have the antenna on the motor
+	-how to get the motor to not twist the cable
+	-Need to find a way to have the motor stop at certain points to get the angle and signal strength
+	-Gave motor to Krishna
 
-* Brainstorming
-* -for attaching motor and antenna, could be very basic like a woodblock on top of the motor and the antenna attached to the block. 
-* -there may be a way to sort of screw on the antenna
-* -for stopping the motor at certain points, could have it move X degrees then wait for maybe 5 seconds to look at the angle and the signal strength, then move on
-* -Or if there is a button/switch, have it move when on or pressed
+Brainstorming
+	-for attaching motor and antenna, could be very basic like a woodblock on top of the motor and the antenna attached to the block. 
+	-there may be a way to sort of screw on the antenna
+	-for stopping the motor at certain points, could have it move X degrees then wait for maybe 5 seconds to look at the angle and the signal strength, then move on
+	-Or if there is a button/switch, have it move when on or pressed
 
-* 11/9/20 
-* -Added to SRS, having trouble with User classes, User interfaces, and stakeholders
-* -Will need others to help with External Interface Requirements
-* -Added motor angle tests to test plan doc
+11/9/20 
+	-Added to SRS, having trouble with User classes, User interfaces, and stakeholders
+	-Will need others to help with External Interface Requirements
+	-Added motor angle tests to test plan doc
 
-* 11/12/20
-* -worked with Krishna on the motor
-* -it can now turn 180 and back while updating the angle the entire time
-* -unable to stop the motor with a button or switch so need to come up with a solution
-* -can have the motor stop for several seconds every ~10 degrees or so
-* -Will give enough time to look at the signal and determine if it's what we're looking for
-* -Don't know of any other way that wouldn't require buying a switch and trying to see if it works
+11/12/20
+	-worked with Krishna on the motor
+	-it can now turn 180 and back while updating the angle the entire time
+	-unable to stop the motor with a button or switch so need to come up with a solution
+	-can have the motor stop for several seconds every ~10 degrees or so
+	-Will give enough time to look at the signal and determine if it's what we're looking for
+	-Don't know of any other way that wouldn't require buying a switch and trying to see if it works
 
-* 11/13/20
-* -met with everyone
-* -Krishna able to find a way to stop the motor from turning, button needs to be held for it to stop, not just pressed
-* -worked on ways to put everything together
-* -Kyle 3D modeled part of an antenna attacher thing and will be finishing it later today
-* -My friend has a 3D printer, will get it printed this weekend
+11/13/20
+	-met with everyone
+	-Krishna able to find a way to stop the motor from turning, button needs to be held for it to stop, not just pressed
+	-worked on ways to put everything together
+	-Kyle 3D modeled part of an antenna attacher thing and will be finishing it later today
+	-My friend has a 3D printer, will get it printed this weekend
 
-* 11/15/20
-* -Got the part printed
-* -took 2 prints to get it to print properly
-* -part is kinda fragile, but parts that break off can easily be glued back on
+11/15/20
+	-Got the part printed
+	-took 2 prints to get it to print properly
+	-part is kinda fragile, but parts that break off can easily be glued back on
 
-* 11/16/20
-* -Met with the group to assemble the prototype
-* -part didn't quite fit on the motor
-* -will try drilling a bigger hole into the bottom, but for now, it's just taped on
-* -Antenna is taped to the sides of the part, will be glued to look better in the future
-* -prototype can pick up a signal and rotates
-* -it will only be rotating 180 degrees
-* -that is all that is needed to get a full "scan" since loop antenna is bidirectional
-* -this also solves the problem of wires getting tangled/twisted
-* -Will need to solder the wires that connect the power supply to the arduino board on to their respective parts because they keep coming off
-* -Met with customer, Dr. Butka, for a prototype demo, was able to show a functioning prototype
-* -Feedback: make sure the characteristics for the loop antenna are correct, see if there may be a way to get the test signal to not frequency jump (makes it harder to test if there's not a consistent signal)
+11/16/20
+	-Met with the group to assemble the prototype
+	-part didn't quite fit on the motor
+	-will try drilling a bigger hole into the bottom, but for now, it's just taped on
+	-Antenna is taped to the sides of the part, will be glued to look better in the future
+	-prototype can pick up a signal and rotates
+	-it will only be rotating 180 degrees
+	-that is all that is needed to get a full "scan" since loop antenna is bidirectional
+	-this also solves the problem of wires getting tangled/twisted
+	-Will need to solder the wires that connect the power supply to the arduino board on to their respective parts because they keep coming off
+	-Met with customer, Dr. Butka, for a prototype demo, was able to show a functioning prototype
+	-Feedback: make sure the characteristics for the loop antenna are correct, see if there may be a way to get the test signal to not frequency jump (makes it harder to test if there's not a consistent signal)
 
-* 11/19/20 - 11/24/20
-* -Have looked at the SRS, SDD, and Test Plan documents but not much more I can add for the time being
-* -Have been focusing on other classes and projects 
+11/19/20 - 11/24/20
+	-Have looked at the SRS, SDD, and Test Plan documents but not much more I can add for the time being as the parts needing to be filled in are on the parts I didn't work on for the project
+	-Have been focusing on other classes and projects 
 
-* 11/30/20
-* -Edited small things in the documents that have to do with the motor and some user interfaces/tests
-* -Meeting with group later today to finish up documents and plan the demo
+11/30/20
+	-Edited small things in the documents that have to do with the motor and some user interfaces/tests
+	-Meeting with group later today to finish up documents and plan the demo
