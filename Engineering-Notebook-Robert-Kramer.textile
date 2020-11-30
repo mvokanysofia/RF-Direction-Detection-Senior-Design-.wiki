@@ -50,10 +50,10 @@
 
 11/5/20 
 	-Met with the group to go over everything
-	-Brainstorming ways to have the antenna on the motor
-	-how to get the motor to not twist the cable
-	-Need to find a way to have the motor stop at certain points to get the angle and signal strength
-	-Gave motor to Krishna
+ 	-Brainstorming ways to have the antenna on the motor
+ 	-how to get the motor to not twist the cable
+ 	-Need to find a way to have the motor stop at certain points to get the angle and signal strength
+ 	-Gave motor to Krishna
 
 Brainstorming
 	-for attaching motor and antenna, could be very basic like a woodblock on top of the motor and the antenna attached to the block. 
