@@ -19,18 +19,19 @@
 	- Was able to get the rotation speed down by changing one variable
 	- Will be very easy to change in the future if needed to spin faster or slower
 	- Figuring out the angle was tougher
-	- 6400 steps is 360 degrees, so 1 step is 0.05625 degrees
+	- 6400 steps is 360 degrees
+        - 1 step is 0.05625 degrees
 	- 1 degree is 17.7778 steps
-	- Having it spin at 17.7778 steps with no delay
+	- Have it spin at 17.7778 steps with no delay
 	- Takes angle after every completion of steps
-	- Multiplies "steps" by 0.05625 to get degrees and adds it to angle
+	- Multiplies "steps" by 0.05625 to get degree
+        - Adds result to angle
 	- Once it reaches 360, it will reset the angle
 	- If we have it rotate in the other direction, changes will need to be made for recording the angle
 
 10/20/20 Standup Meeting
-Will talk about
-               -getting motor to rotate slower
-               -Figuring out how to calculate the angle/display the angle
+-getting motor to rotate slower
+-Figuring out how to calculate the angle/display the angle
 
 10/22/20 Working on SRS
 -difficult to add a lot since I'm only working on one part of the project
@@ -88,6 +89,9 @@ Brainstorming
 -will try drilling a bigger hole into the bottom, but for now, it's just taped on
 -Antenna is taped to the sides of the part, will be glued to look better in the future
 -prototype can pick up a signal and rotates
+-it will only be rotating 180 degrees
+-that is all that is needed to get a full "scan" since loop antenna is bidirectional
+-this also solves the problem of wires getting tangled/twisted
 -Will need to solder the wires that connect the power supply to the arduino board on to their respective parts because they keep coming off
 -Met with customer, Dr. Butka, for a prototype demo, was able to show a functioning prototype
 -Feedback: make sure the characteristics for the loop antenna are correct, see if there may be a way to get the test signal to not frequency jump (makes it harder to test if there's not a consistent signal)
