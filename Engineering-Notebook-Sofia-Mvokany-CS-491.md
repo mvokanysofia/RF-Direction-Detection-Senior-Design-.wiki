@@ -1,0 +1,12 @@
+02/02/21
+ Sprint #1 kicked in. We scheduled a weekly meeting with our customer on Tuesdays at 4PM and a weekly team meeting for Thursdays at 5:30PM.
+Notes from stand-up meeting with Dr Liu:
+- Develop Product Backlog and vision 
+-figure out how to track the signal 
+-reduce frequency hoping
+
+Notes fron meeting with Customer: 
+-Characterize the directional properties of the antenna (possibility that we might have to switch to a different type of antenna or shield this current one) 
+-Study the software defined radio and figure out how to narrow the frequency hopping range 
+- Find a way to output the collected visual data from Airspy to tangible numbers to identify at what time the signal is the strongest/weakest depending on our approach 
+- Connect the SDR and the Arduino to work in tandem (collect time, signal and angle). 
