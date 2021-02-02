@@ -5,7 +5,7 @@ Notes from stand-up meeting with Dr Liu:
 -figure out how to track the signal 
 -reduce frequency hoping
 
-Notes fron meeting with Customer: 
+Notes from meeting with Customer: 
 -Characterize the directional properties of the antenna (possibility that we might have to switch to a different type of antenna or shield this current one) 
 -Study the software defined radio and figure out how to narrow the frequency hopping range 
 - Find a way to output the collected visual data from Airspy to tangible numbers to identify at what time the signal is the strongest/weakest depending on our approach 
