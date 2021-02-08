@@ -10,3 +10,6 @@ Notes from meeting with Customer:
 -Study the software defined radio and figure out how to narrow the frequency hopping range 
 - Find a way to output the collected visual data from Airspy to tangible numbers to identify at what time the signal is the strongest/weakest depending on our approach 
 - Connect the SDR and the Arduino to work in tandem (collect time, signal and angle). 
+02/04/21
+Meeting with the team to discuss what to do next. We decided that we will focus on doing research this weekend. Abigail and Sofia on FHSS(frequency-hopping spread spectrum), Cassandra on computing platforms. 
+Sabrina and Kyle will be working on the characterization of the antenna. 
