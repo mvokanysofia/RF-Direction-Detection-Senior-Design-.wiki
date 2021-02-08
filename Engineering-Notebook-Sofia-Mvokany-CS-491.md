@@ -13,3 +13,6 @@ Notes from meeting with Customer:
 02/04/21
 Meeting with the team to discuss what to do next. We decided that we will focus on doing research this weekend. Abigail and Sofia on FHSS(frequency-hopping spread spectrum), Cassandra on computing platforms. 
 Sabrina and Kyle will be working on the characterization of the antenna. 
+
+02/08/21
+- Radios operate at 915 MHz, therefore they hope around the 33 cm band 902 MHz - 928 MHz. 
