@@ -8,6 +8,6 @@
 2/8
 * Tried to install SolidWorks to start modelling new mount for antenna
 * SolidWorks not installing on lab computer
-* Set up Antenna in anechoic chamber for directionality characterization
-* Issues with set up and antenna alignment. Test results not as expected.
+* Worked with Sabrina to set up Antenna in anechoic chamber for directionality characterization
+* Issues with set up and antenna alignment. Test results not as expected
 * Adjusted test set up so antenna will hopefully stay aligned and left to run tests overnight
