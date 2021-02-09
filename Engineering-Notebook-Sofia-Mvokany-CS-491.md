@@ -15,4 +15,5 @@ Meeting with the team to discuss what to do next. We decided that we will focus 
 Sabrina and Kyle will be working on the characterization of the antenna. 
 
 02/08/21
-- Radios operate at 915 MHz, therefore they hope around the 33 cm band 902 MHz - 928 MHz. 
+Research:
+- Radios operate at 915 MHz, therefore they hope around the 33 cm band 902 MHz - 928 MHz, therefore, to be able to extract the hopping pattern, we can try to decode sections of the frequency band in real time. There are a few options of softwares that I am currently exploring, researching: WSJT-x, DSD+ and FMPA.
