@@ -13,3 +13,28 @@
 2-3-2021
 - Met with team to discuss product vision and PBL
 - I am going to be working with Sofia and another Cassandra on the modifying radios to not frequency hop
+
+***
+2-4-2021
+- Attended class, discussions on revised PBL
+
+***
+2-5-2021
+- Met in-person with team to see full system in action
+- Sofia, Cassandra, and I agreed to split up the 2 radios, one for me and one for Sofia and Cassandra to try to either
+    - Get rid of the frequency hopping
+    - Minimize the frequency hopping
+- Took one of the SIK radios, I have a personal RTL-SDR so we were able to split them up
+
+***
+2-6-2021
+- Talked with Dr. Butka and came up with a personal plan on how to modify the SIK radios
+
+1. Research documentation on the radios
+2. Perform the actual modification to diminish frequency hopping
+3. Plug radio and RTL-SDR into laptop, open AirSpy and check the 915 MHz frequency for results
+4. If results are good, acquire both radios, modify the second, plug one into laptop, one into Pixhawk, and check AirSpy
+
+***
+2-9-2021
+- Attended class discussions
