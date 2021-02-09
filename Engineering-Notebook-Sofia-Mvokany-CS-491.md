@@ -17,3 +17,7 @@ Sabrina and Kyle will be working on the characterization of the antenna.
 02/08/21
 Research:
 - Radios operate at 915 MHz, therefore they hope around the 33 cm band 902 MHz - 928 MHz, therefore, to be able to extract the hopping pattern, we can try to decode sections of the frequency band in real time. There are a few options of softwares that I am currently exploring, researching: WSJT-x, DSD+ and FMPA.
+
+02/09/21
+Exploring WSJT-x software: 
+To work with WSJT-x, I need to connect this software to a port, Airspy to another one and match the ports so that they can output the same data.
