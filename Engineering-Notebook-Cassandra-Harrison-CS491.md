@@ -1,1 +1,2 @@
-2/7/21: I began searching for alternatives to Airspy.
+2/7/21: I began searching for ways to "decode" Airspy. Its looking like it will take a myriad of different softwares such as DSD+.But with DSD+ it will not recognize the radios as input so that is a dead end. I don't think the frequency hopping will be something we can change. I spoke with Sofia about her thoughts and she suggested just trying to analyze the pattern instead of trying to forcibly stop the frequency hopping. 
+
