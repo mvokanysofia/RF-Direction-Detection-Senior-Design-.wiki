@@ -1,0 +1,1 @@
+2/7/21: I began searching for alternatives to Airspy.
