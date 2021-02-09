@@ -1,0 +1,13 @@
+2/2
+* Met with Dr. Butka to establish product backlog for this semester
+
+2/4
+* Met with team to catch new members up on current status
+* Established each team member's focus for the project
+
+2/8
+* Tried to install SolidWorks to start modelling new mount for antenna
+* SolidWorks not installing on lab computer
+* Set up Antenna in anechoic chamber for directionality characterization
+* Issues with set up and antenna alignment. Test results not as expected.
+* Adjusted test set up so antenna will hopefully stay aligned and left to run tests overnight
