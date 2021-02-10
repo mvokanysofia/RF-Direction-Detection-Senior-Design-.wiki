@@ -3,27 +3,27 @@ _Dr Butka RF Loop Antenna_
 
 ## February 2nd, 2021
 * Senior Design class meeting
-* > Updated Dr Liu on meeting time with customer
+* * Updated Dr Liu on meeting time with customer
 * First customer meeting of the Semester with Dr Butka
-* > Set project goals
-* > > Characterize the antenna we currently have
-* > > Modify Software Defined Radio (SDR) to not frequency hop
-* > > Design a 3D printed platform to mount antenna onto the motor securly
-* > > Have the SDR connect from the Arduino
+* * Set project goals
+* * * Characterize the antenna we currently have
+* * * Modify Software Defined Radio (SDR) to not frequency hop
+* * * Design a 3D printed platform to mount antenna onto the motor securly
+* * * Have the SDR connect from the Arduino
 * Defined a team meeting time to work on Product BackLog
 
 ## February 3rd, 2021
 * Zoom meeting with team
-* > Revised the product vision
-* > Updated the Product BackLog
-* > Assigned Tasks to Team Members
-* > > Kyle and I were assigned to the Antenna Characterization task
+* * Revised the product vision
+* * Updated the Product BackLog
+* * Assigned Tasks to Team Members
+* * * Kyle and I were assigned to the Antenna Characterization task
 
 ## February 4th, 2021
 * Senior Design class meeting with Dr Liu
-* > Discussed feedback from the customer meeting
-* > Reviewed Product Vision
-* > Reviewed Product BackLog
+* * Discussed feedback from the customer meeting
+* * Reviewed Product Vision
+* * Reviewed Product BackLog
 
 ## February 5th, 2021
 * In Person Group Meeting
