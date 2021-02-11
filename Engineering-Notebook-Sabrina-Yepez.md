@@ -66,3 +66,11 @@ _Dr Butka RF Loop Antenna_
             * WiDE has R04003C 0.5 oz/sqft (17.5 microns) for the PCB design
     * Connects via SMA port and 50Ω coaxial cable
         * Determine if SDR is matched to 50Ω or requires impedance matching.
+
+## February 11th, 2021
+* Worked on SRS initial release with team. Sections worked on:
+    * Section 1
+    * Section 2
+** Senior Design Zoom Meeting with Dr Liu
+    * Informed team of Antenna Characterization results
+    * Discussed all possible redesign option
