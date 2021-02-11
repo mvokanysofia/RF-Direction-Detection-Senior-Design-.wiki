@@ -11,3 +11,7 @@
 * Worked with Sabrina to set up Antenna in anechoic chamber for directionality characterization
 * Issues with set up and antenna alignment. Test results not as expected
 * Adjusted test set up so antenna will hopefully stay aligned and left to run tests overnight
+
+2/10
+* Feedback from tests showed that wire from antenna to SMA connector acts as another antenna, causing issues
+* Read through antenna theory textbook on loop antennas
