@@ -52,6 +52,7 @@ _Dr Butka RF Loop Antenna_
         * Use a Balun port to join both sides of the antenna
         * Recreate loop antenna with a coaxial cable
         * Use a lumped element connector between both ends of the antenna wire
+        * Make a dipole antenna instead
 
 ## February 10th, 2021
 * Researched feasibility of a PCB antenna design from Open Source Instruments.
@@ -59,5 +60,9 @@ _Dr Butka RF Loop Antenna_
     * Gerber Files for the PCB Loop antenna is available online. 
         * Will try to import to LPFK
         * Need to determine PCB material
+            * PCB needs to be at least 3 times the skin depth of the material.
+            * Copper has a skin depth of 2.16 microns.
+            * Minimum thickness needed would be 6.48 microns.
+            * WiDE has R04003C 0.5 oz/sqft (17.5 microns) for the PCB design
     * Connects via SMA port and 50Ω coaxial cable
         * Determine if SDR is matched to 50Ω or requires impedance matching.
