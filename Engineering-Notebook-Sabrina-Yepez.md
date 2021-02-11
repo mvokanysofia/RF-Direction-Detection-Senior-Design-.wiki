@@ -26,15 +26,38 @@ _Dr Butka RF Loop Antenna_
 
 ## February 5th, 2021
 * In Person Group Meeting
-* > Ran the system at its current state
-* > Defined where the frequency hopping was occurring
-* > Brainstorm different plan of actions to minimize frequency hopping
+    * Ran the system at its current state
+    * Defined where the frequency hopping was occurring
+    * Brainstorm different plan of actions to minimize frequency hopping
 
 ## February 8th, 2021
 * Antenna Charaterization in the WiDE Lab with Kyle
-* > Trained with Blake on using anechoic chamber
-* > 
-* > Brainstorm different plan of actions to minimize frequency hopping
+    * Trained with Blake on using anechoic chamber
+    * Ran calibration antenna in anechoic chamber
+        * Calibration Antenna mounting platform broke mid-calibration
+        * Blake is creating a new calibration mounting platform
+        * Continue to use the calibration data for rough estimate on testing. Results will not be fully accurate (± 3dBi).
+    * Ran loop antenna in anechoic chamber
+        * Data is waiting to be analyzed
+
+## February 9th, 2021
+* Senior Design Zoom Meeting
+    * Class discussion
+    * Infromed Dr Liu of current progress in antenna characterization
+* Met with Blake to review results from the loop antenna characterization
+    * Antenna did not react as expected. In the Phi axis, there was no change in signal transmission. 
+        * There should be spikes after every 90 degree change in the Phi axis (full transmission/no transmission)
+        * The antenna is designed as a open wire loop with both ground and positive running through the same wire, which is throwing off the signal transmission.
+    * Antenna needs to be redesigned. Here are a few ideas:
+        * Use a Balun port to join both sides of the antenna
+        * Recreate loop antenna with a coaxial cable
+        * Use a lumped element connector between both ends of the antenna wire
 
 ## February 10th, 2021
 * Researched feasibility of a PCB antenna design from Open Source Instruments.
+    * PCB version of the loop antenna requires a 3dB Attenuator for coaxial cable processing
+    * Gerber Files for the PCB Loop antenna is available online. 
+        * Will try to import to LPFK
+        * Need to determine PCB material
+    * Connects via SMA port and 50Ω coaxial cable
+        * Determine if SDR is matched to 50Ω or requires impedance matching.
