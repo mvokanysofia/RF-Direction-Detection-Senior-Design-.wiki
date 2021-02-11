@@ -71,6 +71,6 @@ _Dr Butka RF Loop Antenna_
 * Worked on SRS initial release with team. Sections worked on:
     * Section 1
     * Section 2
-** Senior Design Zoom Meeting with Dr Liu
+* Senior Design Zoom Meeting with Dr Liu
     * Informed team of Antenna Characterization results
     * Discussed all possible redesign option
