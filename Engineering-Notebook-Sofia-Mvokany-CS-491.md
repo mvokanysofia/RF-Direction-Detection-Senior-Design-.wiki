@@ -21,3 +21,8 @@ Research:
 02/09/21
 Exploring WSJT-x software: 
 To work with WSJT-x, I need to connect this software to a port, Airspy to another one and match the ports so that they can output the same data.
+After further investigation and the standup meeting, it seems like the hopping pattern will be too complicated to decode, therefore we need to find a different way to extract the data from graphical to frequencies and dB loss. 
+-Explore the idea of DSSS radios ? 
+
+2/11/21
+Worked on breaking down the big tasks incorportated in our sprint backlog and the SRS initial release. 
