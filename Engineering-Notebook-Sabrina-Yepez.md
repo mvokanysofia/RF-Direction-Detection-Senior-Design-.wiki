@@ -72,5 +72,7 @@ _Dr Butka RF Loop Antenna_
     * Section 1
     * Section 2
 * Senior Design Zoom Meeting with Dr Liu
-    * Informed team of Antenna Characterization results
+Informed team of Antenna Characterization results
     * Discussed all possible redesign option
+* Researched broad spectrum frequency hopping
+    * Frequency hopping is determined by carried pusedorandom frequency pattern
