@@ -76,3 +76,8 @@ Informed team of Antenna Characterization results
     * Discussed all possible redesign option
 * Researched broad spectrum frequency hopping
     * Frequency hopping is determined by carried pusedorandom frequency pattern
+
+## February 15th, 2021
+* Found a few instructional links on how to build a loop antenna
+    * We may need to redesign antenna on HFSS to simulation antenna characteristic
+* Asked Dr Rojas for permission to use LPKF for loop antenna manufacturing. 
