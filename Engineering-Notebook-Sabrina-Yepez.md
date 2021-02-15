@@ -43,11 +43,11 @@ _Dr Butka RF Loop Antenna_
 ## February 9th, 2021
 * Senior Design Zoom Meeting
     * Class discussion
-    * Infromed Dr Liu of current progress in antenna characterization
+    * Informed Dr Liu of current progress in antenna characterization
 * Met with Blake to review results from the loop antenna characterization
-    * Antenna did not react as expected. In the Phi axis, there was no change in signal transmission. 
+    * Antenna did not react as expected. In the Theta axis, there was no change in signal transmission. 
         * There should be spikes after every 90 degree change in the Phi axis (full transmission/no transmission)
-        * The antenna is designed as a open wire loop with both ground and positive running through the same wire, which is throwing off the signal transmission.
+        * The antenna is designed as an open wire loop with both ground and positive running through the same wire, which is throwing off the signal transmission.
     * Antenna needs to be redesigned. Here are a few ideas:
         * Use a Balun port to join both sides of the antenna
         * Recreate loop antenna with a coaxial cable
