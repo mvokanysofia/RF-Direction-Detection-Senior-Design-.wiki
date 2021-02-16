@@ -72,7 +72,7 @@ _Dr Butka RF Loop Antenna_
     * Section 1
     * Section 2
 * Senior Design Zoom Meeting with Dr Liu
-Informed team of Antenna Characterization results
+* Informed team of Antenna Characterization results
     * Discussed all possible redesign option
 * Researched broad spectrum frequency hopping
     * Frequency hopping is determined by carried pusedorandom frequency pattern
@@ -80,11 +80,18 @@ Informed team of Antenna Characterization results
 ## February 15th, 2021
 * Found a few instructional links on how to build a loop antenna
     * We may need to redesign antenna on HFSS to simulation antenna characteristic
+    * Coaxial cable circumference of loop antenna determined to be 2.7541 cm operate in 915 MHz
 * Asked Dr Rojas for permission to use LPKF for loop antenna manufacturing. 
+    * Approved
+    * Antenna manufacturing training on LPKF scheduled for Wednesday February 17th
 
 ## February 16th, 2021
 * Created SRS Version 2.2 (Version 5) document and added section prompts
 * Worked on SDD Version 2.1 (Version 4)
     * Created Document
     * Formatted Document 
-    * 
+    * Sections worked on:
+        * 1.1 Purpose and Scope
+        * 1.2 Executive Summary
+        * High-level system architecture 
+        * 1.2.1 System Overview
