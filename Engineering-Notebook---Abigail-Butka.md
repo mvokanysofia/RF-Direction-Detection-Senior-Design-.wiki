@@ -58,3 +58,10 @@
        changing the transmit channel. This process of getting in sync with the other radio takes just a few seconds at high air data rates . . ."
      - If we can locate/replicate this code it could be possible for us to identify the frequency hopping pattern
 - I need to coordinate with Sofia to meet in-person with the "drone" so we can modify NUM_CHANNELS and then check with the SDR to see if there is any difference
+
+- I realized that I can do it w/o Mission Planner
+     - Open PuTTY , create new profile, Serial Connection, COM6, Baud 57600, click Open
+     - Type "+++" and hit enter to start command mode
+     - Type "ATI5" to view all modifiable parameters
+     - Type "ATS10=1" to set NUM_CHANNELS = 1
+     - Typed "ATI5" again to ensure NUM_CHANNELS was modified, confirmed
