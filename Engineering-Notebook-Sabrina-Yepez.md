@@ -81,3 +81,6 @@ Informed team of Antenna Characterization results
 * Found a few instructional links on how to build a loop antenna
     * We may need to redesign antenna on HFSS to simulation antenna characteristic
 * Asked Dr Rojas for permission to use LPKF for loop antenna manufacturing. 
+
+## February 16th, 2021
+* Created SRS Version 2.2 (Version 5) document and added section prompts
