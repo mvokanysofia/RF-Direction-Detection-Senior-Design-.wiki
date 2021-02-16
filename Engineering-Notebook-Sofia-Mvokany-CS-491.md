@@ -26,3 +26,16 @@ After further investigation and the standup meeting, it seems like the hopping p
 
 2/11/21
 Worked on breaking down the big tasks incorportated in our sprint backlog and the SRS initial release. 
+2/16/21
+Research: 
+Telemetry radios: 
+Using mission planner, we can extract graph of the signal strength that both radios are emitting and diagnose the range problem. The RSSI (received signal strength indication) from the local radio and the remrssi is from the remote radio. These values are related to the signals's dBm using the following approximation's equation: 
+signal_dBm = (RSSI*1.9) - 127
+
+This graph will help us determine the amount of signals and noise received on the ground and the aircraft at any time when the connection is active. 
+We can calculate it as the highest given point on the receiving radio. 
+
+Source: https://ardupilot.org/copter/docs/common-3dr-radio-advanced-configuration-and-technical-information.html
+
+Signal decoder softwares: 
+So far, the softwares I have found were not working on the signal band I desired and I was not able to shift it as they seem to be designed for FT8 signals (1.84 MHz - 144 Mhz). I am doing research on UHF signals (33 cm band signals), and softwares used to extract the collect the time and dB loss from the visual graph. 
