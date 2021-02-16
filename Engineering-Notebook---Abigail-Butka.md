@@ -66,3 +66,6 @@
      - Type "AT&W" to write change to EEPROM
      - Disconnected the radio 
      - Reconnected the telemetry, reconnected through PuTTY, "ATI5", confirmed that the NUM_CHANNELS param was changed!
+
+- Met with Sofia to swap telemetry units, updated Sofia's unit with the NUM_CHANNELS=1
+- Lots of signals over Frequencies 914.75-914.25 MHz, they primarily popped up when the radios connected to each other, with peaks that were randomized every time the units connected to each other
