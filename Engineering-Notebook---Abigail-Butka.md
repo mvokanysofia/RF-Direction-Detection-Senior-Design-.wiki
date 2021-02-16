@@ -61,7 +61,9 @@
 
 - I realized that I can do it w/o Mission Planner
      - Open PuTTY , create new profile, Serial Connection, COM6, Baud 57600, click Open
-     - Type "+++" and hit enter to start command mode
+     - Type "+++" and hit enter very quickly to start command mode, "OK" denotes entering
      - Type "ATI5" to view all modifiable parameters
      - Type "ATS10=1" to set NUM_CHANNELS = 1
-     - Typed "ATI5" again to ensure NUM_CHANNELS was modified, confirmed
+     - Type "AT&W" to write change to EEPROM
+     - Disconnected the radio 
+     - Reconnected the telemetry, reconnected through PuTTY, "ATI5", confirmed that the NUM_CHANNELS param was changed!
