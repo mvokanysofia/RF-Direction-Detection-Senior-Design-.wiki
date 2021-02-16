@@ -84,3 +84,7 @@ Informed team of Antenna Characterization results
 
 ## February 16th, 2021
 * Created SRS Version 2.2 (Version 5) document and added section prompts
+* Worked on SDD Version 2.1 (Version 4)
+    * Created Document
+    * Formatted Document 
+    * 
