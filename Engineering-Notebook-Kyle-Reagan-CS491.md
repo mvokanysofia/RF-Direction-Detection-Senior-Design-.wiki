@@ -15,3 +15,10 @@
 2/10
 * Feedback from tests showed that wire from antenna to SMA connector acts as another antenna, causing issues
 * Read through antenna theory textbook on loop antennas
+* Possible solutions include:
+  * Using a balun to connect loop to coax cable
+  * Soldering the ends of the loop antenna to a common ground on the SMA connector to connect to coax cable.
+
+2/13
+* Looked into usage and setup of baluns
+* Designed a potential dipole antenna
