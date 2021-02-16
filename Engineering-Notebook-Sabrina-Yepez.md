@@ -95,3 +95,4 @@ _Dr Butka RF Loop Antenna_
         * 1.2 Executive Summary
         * High-level system architecture 
         * 1.2.1 System Overview
+        * 1.2.2 Design Constraints
