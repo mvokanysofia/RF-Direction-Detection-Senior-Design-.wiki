@@ -1,3 +1,5 @@
 2/7/21: I began searching for ways to "decode" Airspy. Its looking like it will take a myriad of different softwares such as DSD+.But with DSD+ it will not recognize the radios as input so that is a dead end. I don't think the frequency hopping will be something we can change. I spoke with Sofia about her thoughts and she suggested just trying to analyze the pattern instead of trying to forcibly stop the frequency hopping. 
 
 2/11/21: I cleaned up and helped the team put together SRS version 1 for the presentation today.
+
+2/16/21: I researched other SDR decoder options over the weekend. The apporach I found for DSD (digital speech decoder) is the current approach Sofia is trying now since she is the one with the hardware. I learned that if I can determine the SDR/radio codec I can better search for methods to decode. 
