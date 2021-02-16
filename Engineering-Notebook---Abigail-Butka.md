@@ -53,3 +53,8 @@
      - To change the number of freq. hop. channels, you need both radios set up and communicating with each other over Mission Planner
      - Once connected, Initial Setup --> Optional Hardware --> 3DR Radios --> Load settings
      - Modify NUM_CHANNELS to 1, --> upload Firmware
+- From the second link provided:
+     - "The two radios need to work out each others frequency hopping pattern. They do this by slowly changing the receive channel while rapidly 
+       changing the transmit channel. This process of getting in sync with the other radio takes just a few seconds at high air data rates . . ."
+     - If we can locate/replicate this code it could be possible for us to identify the frequency hopping pattern
+- I need to coordinate with Sofia to meet in-person with the "drone" so we can get it working
