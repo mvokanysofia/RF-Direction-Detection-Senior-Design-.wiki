@@ -37,4 +37,19 @@
 
 ***
 2-9-2021
-- Attended class discussions
+- Attended class discussion
+- Worked on SRS documents
+
+***
+2-11-2021
+- Attended class discussion
+
+***
+2-16-2021
+- Researched SIK radio frequency hopping
+     - https://ardupilot.org/copter/docs/common-configuring-a-telemetry-radio-using-mission-planner.html
+     - https://ardupilot.org/copter/docs/common-3dr-radio-advanced-configuration-and-technical-information.html
+     - To change number of channels the radio uses, modify NUM_CHANNELS to 1
+     - To change the number of freq. hop. channels, you need both radios set up and communicating with each other over Mission Planner
+     - Once connected, Initial Setup --> Optional Hardware --> 3DR Radios --> Load settings
+     - Modify NUM_CHANNELS to 1, --> upload Firmware
