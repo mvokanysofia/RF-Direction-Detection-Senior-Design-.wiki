@@ -69,3 +69,6 @@
 
 - Met with Sofia to swap telemetry units, updated Sofia's unit with the NUM_CHANNELS=1
 - Lots of signals over Frequencies 914.75-914.25 MHz, they primarily popped up when the radios connected to each other, with peaks that were randomized every time the units connected to each other
+
+- Later on we will test this same setup, but further away, we are right now next to each other
+- We know the sdr picks up the signal, now we need direction
