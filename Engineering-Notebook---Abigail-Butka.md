@@ -49,17 +49,16 @@
 - Researched SIK radio frequency hopping
      - https://ardupilot.org/copter/docs/common-configuring-a-telemetry-radio-using-mission-planner.html
      - https://ardupilot.org/copter/docs/common-3dr-radio-advanced-configuration-and-technical-information.html
+     - https://docs.px4.io/master/en/data_links/sik_radio.html
+     - https://diydrones.com/forum/topics/3dr-radios-will-not-connect-for-initial-setup
+
      - To change number of channels the radio uses, modify NUM_CHANNELS to 1
      - To change the number of freq. hop. channels, you need both radios set up and communicating with each other over Mission Planner
      - Once connected, Initial Setup --> Optional Hardware --> 3DR Radios --> Load settings
      - Modify NUM_CHANNELS to 1, --> upload Firmware
-- From the second link provided:
-     - "The two radios need to work out each others frequency hopping pattern. They do this by slowly changing the receive channel while rapidly 
-       changing the transmit channel. This process of getting in sync with the other radio takes just a few seconds at high air data rates . . ."
-     - If we can locate/replicate this code it could be possible for us to identify the frequency hopping pattern
-- I need to coordinate with Sofia to meet in-person with the "drone" so we can modify NUM_CHANNELS and then check with the SDR to see if there is any difference
 
-- I realized that I can do it w/o Mission Planner
+
+- My initial plan was to modify NUM_CHANNELS using Mission Planner, but I realized that I can do it w/o Mission Planner
      - Open PuTTY , create new profile, Serial Connection, COM6, Baud 57600, click Open
      - Type "+++" and hit enter very quickly to start command mode, "OK" denotes entering
      - Type "ATI5" to view all modifiable parameters
