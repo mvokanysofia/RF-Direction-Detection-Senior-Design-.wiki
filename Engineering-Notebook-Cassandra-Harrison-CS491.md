@@ -3,3 +3,5 @@
 2/11/21: I cleaned up and helped the team put together SRS version 1 for the presentation today.
 
 2/16/21: I researched other SDR decoder options over the weekend. The apporach I found for DSD (digital speech decoder) is the current approach Sofia is trying now since she is the one with the hardware. I learned that if I can determine the radio codec I can better search for methods to decode. The method I'm looking at uses SDRSharp along with the SDR so I'm going to see if that is applicable to what we have.
+
+2/17/21: I began modifying the SDD to include Mission Planner information and GUIs in the outputs and inputs. I also added possible future contingencies that may apply to the project later.
