@@ -40,3 +40,10 @@ Source: https://ardupilot.org/copter/docs/common-3dr-radio-advanced-configuratio
 Signal decoder softwares: 
 So far, the softwares I have found were not working on the signal band I desired and I was not able to shift it as they seem to be designed for FT8 signals (1.84 MHz - 144 Mhz). I am doing research on UHF signals (33 cm band signals), and softwares used to extract the collect the time and dB loss from the visual graph. 
 - Got a virtual audio cable to connect SDR sharp (Airspy) and DSD plus through the command prompt. 
+
+- Picked up the radios from Abigail, after she changed the number of channels between which the signal could hop to 1, we set a maximum frequency and a minimum frequency. We were able to shift the hop and we can now see, the signal clearly focused between 914.75 and 915.5 MHz. 
+
+2/17/21 
+- worked on the SDD with the group
+- gave the diamond antenna that I have been using to receive the signals with the SDR to Kyle for testing and characterization in the anechoic chamber. 
+
