@@ -22,3 +22,8 @@
 2/13
 * Looked into usage and setup of baluns
 * Designed a potential dipole antenna
+
+2/17
+* Tested the loop antenna we purchased
+* Did research on yagi-uda antenna design and function
+* Looked into loop antenna construction from coax cable
