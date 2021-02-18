@@ -110,6 +110,6 @@ _Dr Butka RF Loop Antenna_
 * Uploaded SDD Version 2.1 onto GitHub
 * Created antenna redesign plan for Sprint 2
     * Team will create 2 antennas designs
-    * I will test, manufacture, and test PCB loop antenna
-    * Kyle and Cassandra will test, manufacture, and test coxial and balun loop antenna
+    * I will design, simulate, manufacture, and test PCB loop antenna
+    * Kyle and Cassandra will design, simulate, manufacture, and test coxial and balun loop antenna
 * Updated Product Backlog
