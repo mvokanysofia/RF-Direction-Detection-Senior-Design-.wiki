@@ -96,3 +96,14 @@ _Dr Butka RF Loop Antenna_
         * High-level system architecture 
         * 1.2.1 System Overview
         * 1.2.2 Design Constraints
+* Customer meeting:
+    * Informed customer of current antenna redesign plan
+    * Customer expressed concern about testing commercial antenna from last semester
+        * Was asked to pause antenna redesign until commercial antenna was tested
+
+## February 17th, 2021
+* Received antenna manufacturing training
+    * Learned to manipulate .dxf files on LPKF CircuitPro software to produce desired antenna
+
+## February 18th, 2021
+* Revised SDD Version 2.1
