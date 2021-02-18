@@ -107,3 +107,4 @@ _Dr Butka RF Loop Antenna_
 
 ## February 18th, 2021
 * Revised SDD Version 2.1
+* Uploaded SDD Version 2.1 onto GitHub
