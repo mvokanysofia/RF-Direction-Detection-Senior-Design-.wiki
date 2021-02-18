@@ -112,3 +112,4 @@ _Dr Butka RF Loop Antenna_
     * Team will create 2 antennas designs
     * I will test, manufacture, and test PCB loop antenna
     * Kyle and Cassandra will test, manufacture, and test coxial and balun loop antenna
+* Updated Product Backlog
