@@ -53,8 +53,10 @@ So far, the softwares I have found were not working on the signal band I desired
 - Started to get the Sprint demo presentation ready. 
 Research on Yagi antenna: 
 https://www.electronics-notes.com/articles/ypo-propagation/yagi-uda-antenna-aerial/theory.php
-data sheets from antennas that we could order for testing
-I am also putting together a purchase request to get a Yagi antenna to test. 
+https://www.elprocus.com/design-of-yagi-uda-antenna/ 
+I am using the Hunt library search engine to find more material. 
+
+I am currently compiling a list of potential Yagi antennas to order for testing, that I will discuss with Dr Butka during out customer's meeting. 
 
 
 
