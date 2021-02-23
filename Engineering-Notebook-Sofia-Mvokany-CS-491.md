@@ -1,4 +1,5 @@
-02/02/21
+02/02/21'
+
  Sprint #1 kicked in. We scheduled a weekly meeting with our customer on Tuesdays at 4PM and a weekly team meeting for Thursdays at 5:30PM.
 Notes from stand-up meeting with Dr Liu:
 - Develop Product Backlog and vision 
