@@ -109,7 +109,9 @@ _Dr Butka RF Loop Antenna_
 * Revised SDD Version 2.1
 * Uploaded SDD Version 2.1 onto GitHub
 * Created antenna redesign plan for Sprint 2
-## February 18th, 2021Team will create 2 antennas designs
+
+## February 18th, 2021
+* Team will create 2 antennas designs
     * I will design, simulate, manufacture, and test PCB loop antenna
     * Kyle and Cassandra will design, simulate, manufacture, and test coaxial and balun loop antenna
 * Updated Product Backlog
