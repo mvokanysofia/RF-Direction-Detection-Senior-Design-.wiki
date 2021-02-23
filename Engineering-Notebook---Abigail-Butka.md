@@ -88,3 +88,5 @@
 2-23-2021
 - Attended class discussion
      - Start working on figuring out the magnitude of the data!
+- Meeting with Dr. Butka
+     - Said to utilize MATLAB to look at signal magnitudes
