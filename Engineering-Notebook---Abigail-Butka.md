@@ -72,3 +72,18 @@
 
 - Later on we will test this same setup, but further away, we are right now next to each other
 - We know the sdr picks up the signal, now we need direction
+
+***
+2-18-2021
+- Attended class discussion
+- Worked on SDS V1
+
+***
+2-19-2021
+- In-person meeting with team, discussed how we were to progress
+- Main goal is to get sprint demo together, there will be a PowerPoint
+- Currently, as previously said in class, I don't have a lot to do until the antenna is chosen and mounted so we can see the SDR# output and determine how to best implement a tracker
+
+***
+2-23-2021
+- Attended class discussion
