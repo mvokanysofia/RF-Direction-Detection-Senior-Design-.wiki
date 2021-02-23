@@ -51,7 +51,12 @@ So far, the softwares I have found were not working on the signal band I desired
  - meeting with the group. We started discussing the next steps. I will continue doing research on the computing platforms and the yagi antenna. 
 2/23/21
 - Started to get the Sprint demo presentation ready. 
-Research on Yagi antenna: https://www.electronics-notes.com/articles/ypo-propagation/yagi-uda-antenna-aerial/theory.php
+Research on Yagi antenna: 
+https://www.electronics-notes.com/articles/ypo-propagation/yagi-uda-antenna-aerial/theory.php
+data sheets from antennas that we could order for testing
+I am also putting together a purchase request to get a Yagi antenna to test. 
+
+
 
 
 
