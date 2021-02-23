@@ -27,3 +27,8 @@
 * Tested the loop antenna we purchased
 * Did research on yagi-uda antenna design and function
 * Looked into loop antenna construction from coax cable
+
+2/19
+* Looked into possible coax cables for use
+* Need one with a solid, single-stranded conductor
+* Can possibly purchase from digikey or local electrical supply store
