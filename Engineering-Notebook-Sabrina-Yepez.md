@@ -120,3 +120,8 @@ _Dr Butka RF Loop Antenna_
 * Group meeting:
     * Updated Kyle and Cassandra on the goal for next semester coaxial antenna
     * Discussed software update
+
+## February 23rd, 2021
+* Identified products that need to be ordered for PCB loop antenna
+    * right angle SMA connector
+    * Consolidated RG58A/U 50 ohm Coaxial Cable
