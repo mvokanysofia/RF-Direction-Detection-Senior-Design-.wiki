@@ -45,5 +45,10 @@ So far, the softwares I have found were not working on the signal band I desired
 
 2/17/21 
 - worked on the SDD with the group
-- gave the diamond antenna that I have been using to receive the signals with the SDR to Kyle for testing and characterization in the anechoic chamber. 
+- gave the diamond antenna that I have been using to receive the signals with the SDR to Kyle for testing and characterization in the anechoic chamber.
+
+2/18/21
+ - meeting with the group. We started discussing the next steps. I will continue doing research on the computing platforms and the yagi antenna. 
+2/23/21
+- Started to get the Sprint demo presentation ready. 
 
