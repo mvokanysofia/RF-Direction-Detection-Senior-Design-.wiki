@@ -61,6 +61,10 @@ I am using the Hunt library search engine to find more material.
 
 I am currently compiling a list of potential Yagi antennas to order for testing, that I will discuss with Dr Butka during out customer's meeting. 
 
+2/25/21 
+- Visited the library and got some books on modern antenna theory to further understand the theory and design behind Yagi antennas 
+- Worked on the Sprint demo presentation 
+
 
 
 
