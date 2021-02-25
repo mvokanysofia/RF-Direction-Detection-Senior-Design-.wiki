@@ -90,3 +90,12 @@
      - Start working on figuring out the magnitude of the data!
 - Meeting with Dr. Butka
      - Said to utilize MATLAB to look at signal magnitudes
+
+***
+2-26-2021
+- Worked on Sprint 1 Demo
+
+***
+2-25-2021
+- Worked on Sprint 1 Demo
+- Attended class and presented
