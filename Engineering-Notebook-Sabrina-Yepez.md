@@ -125,3 +125,18 @@ _Dr Butka RF Loop Antenna_
 * Identified products that need to be ordered for PCB loop antenna
     * right angle SMA connector
     * Consolidated RG58A/U 50 ohm Coaxial Cable
+* Approved by Customer to continue with Antenna Characterization
+
+## February 24th, 2021
+* Worked on Sprint 1 Presentation
+* Researched into the expected radiation measurements of a loop antenna
+* Identified a Skin Effect Issue on the previous antenna 
+
+## February 25th, 2021
+* Team Meeting:
+    * Finished up Sprint 1 Presentation
+    * Reorganized presentation for better flow
+    * Delegated slide presentation to certain people
+* Class Meeting:
+    * Presented Sprint 1 Presentation
+    * Attended Classmates Sprint 1 Presentations
