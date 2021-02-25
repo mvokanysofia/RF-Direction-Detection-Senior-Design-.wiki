@@ -9,3 +9,5 @@
 2/18/21: Sofia and I arranged to meet separately after the group meeting to try to get through some of the roadblocks she's been having. I'll keep brainstorming things before then so I can bring some viable options.
 
 2/22/21:  As a team we met Friday to discuss wrapping up this sprint, and planning roles for the next sprint. Next sprint I'll be helping Kyle with the antenna so I'll be getting familiar with research related to his roadblocks so I can be prepared to begin next sprint strong. This week I'll be overlooking the documentation, and presentation for the demo, as well as doing any miscellaneous tasks the team needs done to help wrap up the sprint.
+
+2/24/21: I set up the slide for the sprint summary and prepared to speak on the introduction for the presentation tomorrow. I'm still researching antenna theory to begin the next sprint strong on Monday.
