@@ -144,3 +144,4 @@ _Dr Butka RF Loop Antenna_
 ## March 1st, 2021
 * Identified coaxial jumper cable for PCB antenna
 * Found a SMA PCB connector in the WiDE lab for the PCB antenna
+* Updated PBL
