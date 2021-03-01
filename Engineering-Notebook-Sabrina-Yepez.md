@@ -140,3 +140,7 @@ _Dr Butka RF Loop Antenna_
 * Class Meeting:
     * Presented Sprint 1 Presentation
     * Attended Classmates Sprint 1 Presentations
+
+## March 1st, 2021
+* Identified coaxial jumper cable for PCB antenna
+* Found a SMA PCB connector in the WiDE lab for the PCB antenna
