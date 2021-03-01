@@ -65,7 +65,27 @@ I am currently compiling a list of potential Yagi antennas to order for testing,
 - Visited the library and got some books on modern antenna theory to further understand the theory and design behind Yagi antennas 
 - Worked on the Sprint demo presentation 
 
+3/1/21
+Antenna theory research: Yagi antenna 
+Book: Antennas and radiowave propagation
+ Chap 3: 3.9 Parasitic antennas 
+Parasite antennas = not all the elements are driven. ex: Yagi-Uda array. 
+Issue with developing parasitic antennas: difficulty in calculating the mutual impedances, electrical lengths and optimal spacing. (integrated in complex non linear ways)
 
+A simple parasitic array will consist of a reflector and a driven element. This is a two-element array. 
+reflector - non driven element - its voltage is 0 and we can say 0 =Z11.I1 + Z12.I2 and V2 = Z12.I1 + Z22.I2
 
+We can solve and find the currents I1 and I2. 
+I1 = -Z12.V2/Z11.Z22 -(Z12)^2 and I2 = Z11.V2/Z111.Z22 - (Z12)^2
 
+From the ratio I1/I2, we have the array factor. (Refer to (3.94)) 
+You obtain maximum radiation when the angle relative to the array phi=0. 
+In practice, the reflector's electrical length must be greater than the resonant's length and the spacing d should be around 0.15*lambda0. 
+Ideally, d = lamda0/4, alpha*d = -pi/2 and |Z12/Z11|=1 . With this value of d, Z12 is small i.e small induced current. So d smaller is better. 
+When parasitic element shorter than resonant's length, it acts like a director and maximum radiation occurs in its direction. Optimized results happen when using both reflector and director parasitic elements --> Yagi array. 
 
+Shortcoming: small radiation resistance at the driven element and bandwidth only 2 to 3% because of critical tuning of parasitic elements. (narrow band antenna) 
+Typical Yagi antenna: end-fire array with one driven element, one reflector and several director elements. 
+All terminal voltages are 0 in the elements. The -1 element is the reflector, 0 the driven element and 1,2,...n the director elements.(Check equations 3.95)
+
+If we know all of the mutual impedances, we can calcutate the induced current and the radiating field. This design requires that we choose appropriate spacing d, between the elements, and electrical lengths l to obtain current of the appropriate phase and get in-phase radiated field in the forward direction. 
