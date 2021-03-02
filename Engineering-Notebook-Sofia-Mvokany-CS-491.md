@@ -92,3 +92,8 @@ Typical Yagi antenna: end-fire array with one driven element, one reflector and 
 All terminal voltages are 0 in the elements. The -1 element is the reflector, 0 the driven element and 1,2,...n the director elements.(Check equations 3.95)
 
 If we know all of the mutual impedances, we can calcutate the induced current and the radiating field. This design requires that we choose appropriate spacing d, between the elements, and electrical lengths l to obtain current of the appropriate phase and get in-phase radiated field in the forward direction. 
+
+3/2/21 
+- Set up a meeting with Krishna and Abigail to discuss how to work with GNU radio and/or Simulink as our computing platform 
+- Downloaded GNU radio on my computer but it seems to flag it as a virus, therefore Abigail was tasked to download it and start it on her computer. We will work together on that. 
+- Send out purchase request to Dr Butka 
