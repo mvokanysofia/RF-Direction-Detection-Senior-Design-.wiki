@@ -147,3 +147,8 @@ _Dr Butka RF Loop Antenna_
 * Updated PBL
 * Designed initial PCB antenna on the LPKF ProCircuit software
 * Began micromachining PCB antenna
+    * LPKF Error: Insufficient under pressure - please check exhaust!
+
+## March 2nd, 2021
+* Informed Dr Rojas about LPKF error
+    * Contacted LPKF customer support for assistance
