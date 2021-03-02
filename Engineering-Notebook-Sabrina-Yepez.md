@@ -145,3 +145,5 @@ _Dr Butka RF Loop Antenna_
 * Identified coaxial jumper cable for PCB antenna
 * Found a SMA PCB connector in the WiDE lab for the PCB antenna
 * Updated PBL
+* Designed initial PCB antenna on the LPKF ProCircuit software
+* Began micromachining PCB antenna
