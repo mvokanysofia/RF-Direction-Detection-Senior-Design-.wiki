@@ -152,3 +152,4 @@ _Dr Butka RF Loop Antenna_
 ## March 2nd, 2021
 * Informed Dr Rojas about LPKF error
     * Contacted LPKF customer support for assistance
+        * Response: Error is due to material not being fully on the manufacturing table. Will need to utilize tape to get material secured on the manufacturing table. 
