@@ -110,4 +110,5 @@
      - This data then goes through a filter, then a complex to magnitude-phase block
           - I believe the output of this complex to magnitude block is what we're looking for
 
-- If this is the case, we could go with either GNU-Radio or Simulink, I personally have more experience with Simulink so I think that would be the better solution
+- If this is the case, we could go with either GNU-Radio or Simulink, I personally have more experience with Simulink 
+     - To solve the lack of experience with GNU-Radio, Sofia, Krishna, and I are going to meet up to learn more about it as Krishna has experience using GNU-Radio
