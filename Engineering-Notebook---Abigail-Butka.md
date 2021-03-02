@@ -99,3 +99,15 @@
 2-25-2021
 - Worked on Sprint 1 Demo
 - Attended class and presented
+
+***
+3-2-2021
+- Talked with Sofia about the computing platform, she asked me to help out as she has hit a wall
+- Sofia also asked me to download and test out GNU-radio
+     - I downloaded GNU-radio and opened up the gnuradio-companion, it is similar to Simulink
+- I also looked into alternate computing platforms, namely Simulink as I have prior experience with the RTL-SDR additional packages
+     - The code I have brings in RTL-SDR information, you set the center frequency to 25 kHz lower than the intended frequency, and this sets the frequency of choice to 25 kHz
+     - This data then goes through a filter, then a complex to magnitude-phase block
+          - I believe the output of this complex to magnitude block is what we're looking for
+
+- If this is the case, we could go with either GNU-Radio or Simulink, I personally have more experience with Simulink so I think that would be the better solution
