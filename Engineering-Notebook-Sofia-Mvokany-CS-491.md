@@ -66,8 +66,11 @@ I am currently compiling a list of potential Yagi antennas to order for testing,
 - Worked on the Sprint demo presentation 
 
 3/1/21
+- Downloaded GNU Radio to explore it as a computing platform for the SDR data 
+- Contacted Krishna for some help and guidance on how she extracted the data from GNU for the RFR team. 
 Antenna theory research: Yagi antenna 
 Book: Antennas and radiowave propagation
+Notes: 
  Chap 3: 3.9 Parasitic antennas 
 Parasite antennas = not all the elements are driven. ex: Yagi-Uda array. 
 Issue with developing parasitic antennas: difficulty in calculating the mutual impedances, electrical lengths and optimal spacing. (integrated in complex non linear ways)
