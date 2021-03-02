@@ -153,3 +153,7 @@ _Dr Butka RF Loop Antenna_
 * Informed Dr Rojas about LPKF error
     * Contacted LPKF customer support for assistance
         * Response: Error is due to material not being fully on the manufacturing table. Will need to utilize tape to get material secured on the manufacturing table. 
+* Manufactured Version 1 of the PCB Antenna
+    * Missing Heat and Hatch toolpaths, so it did not remove the copper layer as expected
+        * Solution: There were 2 board outlines. I deleted one of the outlines and made it into a closed path. Recalculating the toolpath added the heat and hatch layer
+* Manufactured Version 2 of the PCB Antenna
