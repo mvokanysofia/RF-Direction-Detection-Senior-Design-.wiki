@@ -156,7 +156,14 @@ _Dr Butka RF Loop Antenna_
 * Manufactured Version 1 of the PCB Antenna
     * Missing Heat and Hatch tool paths, so it did not remove the copper layer as expected
         * Solution: There were 2 board outlines. I deleted one of the outlines and made it into a closed path. Recalculating the tool path added the heat and hatch layer
-* Calibrated new tool paths to fully remove copper and fully exposed the substrate.
+* Started calibration on new tool paths 
+    * Goal: Fully remove copper and exposed the substrate where needed.
 
 ## March 3rd, 2021
-* Manufactured Version 2 of the PCB antenna
+* Finished tool path calibration
+* Updated hardware aspects of the SRS V5
+    * 1.1 System to be Produced
+    * 2.1 Assumptions
+    * 2.3 Event Table
+    * 3.2.2 Hardware Interfaces
+    * 3.2.4 Communication Interfaces
