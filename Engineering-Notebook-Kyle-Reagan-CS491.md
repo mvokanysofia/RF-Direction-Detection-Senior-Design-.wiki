@@ -32,3 +32,12 @@
 * Looked into possible coax cables for use
 * Need one with a solid, single-stranded conductor
 * Can possibly purchase from digikey or local electrical supply store
+
+2/25
+* Started working on antenna simulation using coax cable
+* Issue with shaping the center conductor into loop
+
+3/2
+* Finished initial simulation
+* Met with Dr. Butka to purchase cables
+* Began to work on a simulation with a twisted and warped coax cable instead of straight one
