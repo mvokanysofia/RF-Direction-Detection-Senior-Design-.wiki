@@ -110,5 +110,7 @@
      - This data then goes through a filter, then a complex to magnitude-phase block
           - I believe the output of this complex to magnitude block is what we're looking for
 
-- If this is the case, we could go with either GNU-Radio or Simulink, I personally have more experience with Simulink 
-     - To solve the lack of experience with GNU-Radio, Sofia, Krishna, and I are going to meet up to learn more about it as Krishna has experience using GNU-Radio
+- Met with Sofia and Krishna to learn more about GNU-Radio, Krishna has prior experience with it
+- Came to the conclusion that we will give Simulink a shot first
+- I will show Sofia the ropes of the software as well as collect data using the SDR on Friday during our in-person team meeting
+     - We will use this data for testing/modifying the pre-existing Simulink code to our needs
