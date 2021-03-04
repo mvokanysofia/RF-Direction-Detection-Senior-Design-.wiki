@@ -98,3 +98,6 @@ If we know all of the mutual impedances, we can calcutate the induced current an
 - Downloaded GNU radio on my computer but it seems to flag it as a virus, therefore Abigail was tasked to download it and start it on her computer. We will work together on that. 
 - Send out purchase request to Dr Butka 
 - Met with Krishna and Abigail and discussed the future of our computing platforms. We will be using Simulink to simulate the wave and compare it to the SDr generated wave. Abigail and I will meet on Friday to start running the simulation. 
+
+3/4/21
+- Updated the Sprint backlog and the SRS V2 software interface. 
