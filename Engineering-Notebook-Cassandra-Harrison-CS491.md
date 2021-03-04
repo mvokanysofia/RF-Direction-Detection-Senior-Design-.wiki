@@ -11,3 +11,5 @@
 2/22/21:  As a team we met Friday to discuss wrapping up this sprint, and planning roles for the next sprint. Next sprint I'll be helping Kyle with the antenna so I'll be getting familiar with research related to his roadblocks so I can be prepared to begin next sprint strong. This week I'll be overlooking the documentation, and presentation for the demo, as well as doing any miscellaneous tasks the team needs done to help wrap up the sprint.
 
 2/24/21: I set up the slide for the sprint summary and prepared to speak on the introduction for the presentation tomorrow. I'm still researching antenna theory to begin the next sprint strong on Monday.
+
+3/3/21: I was out of town Sunday-Monday for a close family surgery so I wasn't able to do much during that time. I touched base with Kyle to meet as soon as the ordered parts come in, which I anticipate to be soon. I'm helping with the SRS while I wait.
