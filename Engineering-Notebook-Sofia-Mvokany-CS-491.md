@@ -101,3 +101,11 @@ If we know all of the mutual impedances, we can calcutate the induced current an
 
 3/4/21
 - Updated the Sprint backlog and the SRS V2 software interface. 
+
+3/5/21
+- met with the team and decided that we will test the Yagi antenna at 3:30pm on Monday 
+- met with Abigail to test Simulink. We were able to run the test but we got the result from Simulink with dbm vs frequency while Airspy gives us dbFS vs frequency. We are getting very similar displays around our center frequency but not quite the same. We are not sure of what is happening and we need to check with Dr Butka and see if he could help her find out what is the conversion rate and why our display is different than the Airspy one. 
+- picked up the commercial yagi antennas from Dr Butka. Missing the adapter for two of those. But one of the antennas has the proper SMA connector. We will test this one in the anechoic chamber. 
+
+3/8/21
+- We were not able to get into the lab and use the anechoic chamber due to capacity restriction in the WIDE lab. We rescheduled the test for tomorrow after 5pm. 
