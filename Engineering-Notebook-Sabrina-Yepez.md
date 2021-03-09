@@ -167,3 +167,21 @@ _Dr Butka RF Loop Antenna_
     * 2.3 Event Table
     * 3.2.2 Hardware Interfaces
     * 3.2.4 Communication Interfaces
+
+## March 4th, 2021
+* Class zoom meeting:
+    * Updated Dr Liu on progress
+
+## March 5th, 2021
+* Manufactured PCB loop antenna on the LPKF
+* Attended team meeting to go over hardware and software plans
+
+## March 8th, 2021
+* Added solder on the PCB antenna through holes so that the loop antenna would be connected to ground
+    * Tried using 0.6mm vias, but the PCB material was too thin for proper placement
+* Soldered the SMA connector of the PCB loop antenna
+* Measured the S11 of the loop antenna on the ENA signal analyzer
+    * Unmatched at the 900 MHz to 930 Mhz range (measured a constant -10 dB)
+    * Talked with Kyle and found that the antenna was coupled using capacitors
+        * Asked Sofia to simulate the S11 data on ADS
+        * Going to use the ADS smith chart to figure out the required capacitance to make the antenna matched at 915 MHz
