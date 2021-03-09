@@ -112,6 +112,6 @@ If we know all of the mutual impedances, we can calcutate the induced current an
 
 3/9/21
 
--met with Abigail and worked on the reading the RTl-SDR received signal using Simulink. We were able to identify the signal at 917.25 MHz. 
+- met with Abigail and worked on the reading the RTl-SDR received signal using Simulink. We were able to identify the signal at 917.25 MHz. 
 - run ADS simulation for Sabrina 
 
