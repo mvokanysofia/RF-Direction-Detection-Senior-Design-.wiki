@@ -114,3 +114,11 @@
 - Came to the conclusion that we will give Simulink a shot first
 - I will show Sofia the ropes of the software as well as collect data using the SDR on Friday during our in-person team meeting
      - We will use this data for testing/modifying the pre-existing Simulink code to our needs
+
+***
+3-9-2021
+- Completed task "Read Signal from RTL-SDR in Simulink"
+- Completed task "Compare SDRSharp signal to Simulink signal"
+- Started task "Edit Simulink diagram to output magnitude and phase angle"
+     - Current issues with this - images - the current output of raw/after band-pass do not look appropriate - it is centered/symmetrical around 0
+          - This code worked as expected previously with the same outputs, it could just be we are interpreting/outputting things incorrectly
