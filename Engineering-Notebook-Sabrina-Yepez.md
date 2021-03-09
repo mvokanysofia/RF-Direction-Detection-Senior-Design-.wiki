@@ -183,5 +183,10 @@ _Dr Butka RF Loop Antenna_
 * Measured the S11 of the loop antenna on the ENA signal analyzer
     * Unmatched at the 900 MHz to 930 Mhz range (measured a constant -10 dB)
     * Talked with Kyle and found that the antenna was coupled using capacitors
-        * Asked Sofia to simulate the S11 data on ADS
-        * Going to use the ADS smith chart to figure out the required capacitance to make the antenna matched at 915 MHz
+        * Need to use smith chart to figure out the required capacitance to make the antenna matched at 915 MHz
+
+## March 9th, 2021
+* Asked Sofia to simulate the S11 data on ADS
+    * ADS on my computer crashes before I can run the simulation.
+    * Asked IT to download ADS on the WiDE computer, but running into scheduling conflicts
+* Updated PBL
