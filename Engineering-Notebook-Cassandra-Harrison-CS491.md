@@ -14,5 +14,4 @@
 
 3/3/21: I was out of town Sunday-Monday for a close family surgery so I wasn't able to do much during that time. I touched base with Kyle to meet as soon as the ordered parts come in, which I anticipate to be soon. I'm helping with the SRS while I wait.
 
-3/9/21: Waiting on parts to be delivered so I can begin the antenna system redesign with Kyle. We planned to do some antenna testing in the lab to see if 
- the yagi antenna redesign is a better option, but the lab was too full to do it yesterday afternoon. The new plan is today at 5 to do that testing. Since the test plan is due this Thursday, my current focus is rewriting that to have the documentation prepared and good to go.
+3/9/21: Waiting on parts to be delivered so I can begin the antenna system redesign with Kyle. We planned to do some antenna testing in the lab chamber to see if the yagi antenna redesign is a better option, but the lab was too full to do it yesterday afternoon. The new plan is today at 5 to do that testing. Since the test plan is due this Thursday, my current focus is rewriting that to have the documentation prepared and good to go.
