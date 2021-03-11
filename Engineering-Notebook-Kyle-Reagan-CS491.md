@@ -45,3 +45,6 @@
 3/7
 * Assisted Sabrina with PCB antenna construction
 * Helped test S11 of PCB antenna
+
+3/10
+* Worked on Test Plan
