@@ -190,3 +190,6 @@ _Dr Butka RF Loop Antenna_
     * ADS on my computer crashes before I can run the simulation.
     * Asked IT to download ADS on the WiDE computer, but running into scheduling conflicts
 * Updated PBL
+
+## March 10th, 2021
+* Worked with Kyle and creating and updating Test Plan documentation from a hardware perspective
