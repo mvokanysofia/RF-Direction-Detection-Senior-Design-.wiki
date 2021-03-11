@@ -122,3 +122,4 @@
 - Started task "Edit Simulink diagram to output magnitude and phase angle"
      - Current issues with this - images - the current output of raw/after band-pass do not look appropriate - it is centered/symmetrical around 0
           - This code worked as expected previously with the same outputs, it could just be we are interpreting/outputting things incorrectly
+- Met with Sofia, she gave me the telemetry units and SDR/Antenna setup to see what exactly the issue is
