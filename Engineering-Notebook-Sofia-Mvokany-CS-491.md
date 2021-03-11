@@ -114,4 +114,10 @@ If we know all of the mutual impedances, we can calcutate the induced current an
 
 - met with Abigail and worked on the reading the RTL-SDR received signal using Simulink. We were able to identify the signal at 917.25 MHz. 
 - run ADS simulation for Sabrina 
+- went to the WIDE lab to see if we could mount the antenna in the anechoic chamber. Based on the current set up, we were not able to mount it but we have two ways that might work. One will be to disconnect the pipe and screw the yagi antenna directly on top of port. It might not be fully centered but we can try or, our second option would be to design a grip to 3D print and hold the antenna in place around the center pipe. 
+
+3/11/21
+- updated Test plan 
+- sent out an email to Justin to schedule a time for me to test the yagi antenna in the anechoic chamber. 
+
 
