@@ -42,7 +42,7 @@
 * Met with Dr. Butka to purchase cables
 * Began to work on a simulation with a twisted and warped coax cable instead of straight one
 
-3/7
+3/8
 * Assisted Sabrina with PCB antenna construction
 * Helped test S11 of PCB antenna
 
