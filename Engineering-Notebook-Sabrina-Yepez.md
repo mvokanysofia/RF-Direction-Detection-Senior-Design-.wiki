@@ -193,3 +193,16 @@ _Dr Butka RF Loop Antenna_
 
 ## March 10th, 2021
 * Worked with Kyle and creating and updating Test Plan documentation from a hardware perspective
+
+## March 11th, 2021
+* Calculated component values for antenna LC matching circuit
+    * Capacitor = 1.64pF
+    * Inductor = 6.15 nH
+        * Verified using ADS simulation
+* Checked WiDE Lab inventory for components
+    * Only inductor we have is 250 nH
+* Shorted PCB Antenna
+    * Measured S11 and got the same results
+    * Antenna works great... in the 7.5 GHz range. Not suitable for our applications
+        * Antenna is not scaled properly, should have a 3 cm circumference. The one from the dxf file is much larger. 
+        * Will attempt to model PCB on HFSS and run simulation there.
