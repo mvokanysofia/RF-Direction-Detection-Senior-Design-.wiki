@@ -48,3 +48,9 @@
 
 3/10
 * Worked on Test Plan
+
+3/12
+* Characterized yagi antenna with Sofia
+
+3/17
+* Updated SDD
