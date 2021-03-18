@@ -126,6 +126,7 @@ If we know all of the mutual impedances, we can calcutate the induced current an
 
 3/18/21 
 
+- edited the SRS 
 
 
 
