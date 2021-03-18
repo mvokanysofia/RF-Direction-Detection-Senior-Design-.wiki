@@ -120,4 +120,12 @@ If we know all of the mutual impedances, we can calcutate the induced current an
 - updated Test plan 
 - sent out an email to Justin to schedule a time for me to test the yagi antenna in the anechoic chamber. 
 
+3/12/21
+- tested the commercial yagi antenna in the anechoic chamber with Kyle. Our set up was very artisanal but we made it work. (Kyle has the visuals from the test) 
+- The antenna is showing good gain at 90 degrees, showing directionality. We will have to run the test again to confirm this. We need to do it under direct supervision from Justin from now on, to make sure we execute it properly. 
+
+3/18/21 
+
+
+
 
