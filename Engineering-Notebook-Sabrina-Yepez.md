@@ -206,3 +206,13 @@ _Dr Butka RF Loop Antenna_
     * Antenna works great... in the 7.5 GHz range. Not suitable for our applications
         * Antenna is not scaled properly, should have a 3 cm circumference. The one from the dxf file is much larger. 
         * Will attempt to model PCB on HFSS and run simulation there.
+
+## March 12th, 2021
+* Attended group meeting
+    * Informed group that the open source PCB antenna did not work in our frequency range
+    * Asked Kyle to send his HFSS files so that I could use it as a template for a new PCB design
+
+## March 17th, 2021
+* Updated SDD from a hardware/antenna perspective
+* Uploaded SDD to github
+* Received HFSS file from Kyle
