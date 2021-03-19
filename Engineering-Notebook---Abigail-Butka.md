@@ -123,3 +123,18 @@
      - Current issues with this - images - the current output of raw/after band-pass do not look appropriate - it is centered/symmetrical around 0
           - This code worked as expected previously with the same outputs, it could just be we are interpreting/outputting things incorrectly
 - Met with Sofia, she gave me the telemetry units and SDR/Antenna setup to see what exactly the issue is
+
+***
+3-13-2021
+- Met with Dr. Butka to work on telemetry radios
+- May have bricked one of the radios trying to update parameters through Mission Planner
+- Raw data output appears to work better than interpreting the filtered - probably because filtering is AM filtering instead of FM, an oversight on my part
+
+***
+3-18-2021
+- Worked on SDD
+
+***
+3-19-2021
+- Met with rest of the team to discuss progress
+- Made plans to work with Sofia on the telemtry radios
