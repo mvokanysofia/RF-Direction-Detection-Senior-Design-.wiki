@@ -138,3 +138,15 @@
 3-19-2021
 - Met with rest of the team to discuss progress
 - Made plans to work with Sofia on the telemtry radios
+
+***
+3-20-2021
+- Worked with Dr. Butka again on telemetry radios
+- Butka bought new telemetry radios as we bricked the previous set - we now know how to reflash the firmware
+- set num channels = 1
+- set min/max to 915/916
+- Used explore_the_spectrum.slx to view the spectrum centered at 915.10, got video showing the directional antenna working
+     - The packets are sent intermittently, we want to try modifying the radio to send packets more frequently
+- set Error Control on to send more packets 
+- Tried modifying baud to be lower, meaning more packets sent, and bricked the radios
+- The Mission Planner method of modifying the radios is very convenient, but not well coded. The alternative is doing everything by hand, but it takes absolutely forever to do
