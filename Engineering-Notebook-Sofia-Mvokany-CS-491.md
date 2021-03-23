@@ -129,11 +129,12 @@ If we know all of the mutual impedances, we can calcutate the induced current an
 - edited the SRS 
 
 3/19/21
-- In isolation. reached out to Dr Butka to coordinate Kyle picking up the supplies for the coaxial loop antenna.
+- In isolation. Reached out to Dr Butka to coordinate Kyle picking up the supplies for the coaxial loop antenna.
 
 3/23/21
 
 - I have been in isolation since Thursday after testing positive for COVID-19 so it has been hard for me to participate in in-person testing for our project. 
+- Discussed with my teammates the research I can perform remotely to help support them in what they are doing in person currently. I will be doing research on PCB loop or dipole antennas for Sabrina, to help shift the frequency band used and will start working on the presentation for Thursday. 
 
 
 
