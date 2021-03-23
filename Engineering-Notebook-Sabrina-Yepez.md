@@ -216,3 +216,22 @@ _Dr Butka RF Loop Antenna_
 * Updated SDD from a hardware/antenna perspective
 * Uploaded SDD to github
 * Received HFSS file from Kyle
+
+## March 18th, 2021
+* Researched PCB loop and dipole antenna designs
+    * Relatively new field of RF due to the affects of the dielectric on radiation patterns
+    * Due to time constraints, shifting focus to the two antennas we already have
+
+## March 19th, 2021
+* Attended group meeting
+    * Updated team on PCB antenna findings
+    * Made a plan with Kyle to manufacture and test the antennas next week
+
+## March 22nd, 2021
+* Manufacture 2 Coaxial loop antennas with Kyle
+    * Note: the coaxial cable has a 75 Ohm impedance, which is fine for testing purposes, but may need to matched for system integration 
+    * Waiting on SMA connector adapter to arrive to test these antennas. 
+
+## March 23rd, 2021
+* Asked Sofia and Cassandra to look into the possibility of designing a 33-cm band PCB antenna 
+    * If successful we can document our findings in a research paper by the end of the semester (time permitting)
