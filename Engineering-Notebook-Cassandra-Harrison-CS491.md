@@ -20,4 +20,4 @@
 
 3/18/21: The coaxial cable came in, I'm going to try to collect it from Dr.Butka tomorrow if my precautionary covid test is negative (I'm getting one just to be safe :) ) After that comes in we can begin restructuring the system to get some real progress in for this sprint. In the meantime to prepare for the SDD deliverable I helped rework some sections to have better wording and provide more concise descriptions to reflect the nature of the sprint. 
 
-3/23/21: I quarantined all weekend waiting for my tests to return, I'm all clear and feeling good! I'll be doing some research into PCB/Loop antenna design to assist in the redesign. Sofia is still not feeling well so I'm hoping doing this will help take some load off her.
+3/23/21: I quarantined all weekend waiting for my tests to return, I'm all clear and feeling good! I'll be doing some research into PCB/Loop antenna design to assist in the redesign. Sofia is still not feeling well so I'm hoping helping her with this will help take some load off her and help Kyle and Sabrina have good options.
