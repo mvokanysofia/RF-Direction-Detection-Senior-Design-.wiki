@@ -54,3 +54,13 @@
 
 3/17
 * Updated SDD
+
+3/19
+* Package with cables for coax loop antenna arrived
+
+3/22
+* Worked with Sabrina to construct loop antennas
+* Coax instead of SMA connectors on the cables, so adapters are necessary for testing
+
+3/23
+* Coax-SMA adapters arrived
