@@ -235,3 +235,19 @@ _Dr Butka RF Loop Antenna_
 ## March 23rd, 2021
 * Asked Sofia and Cassandra to look into the possibility of designing a 33-cm band PCB antenna 
     * If successful we can document our findings in a research paper by the end of the semester (time permitting)
+* Customer Meeting:
+    * Decided to disregard all other antenna options and shift our focus on system integrations
+    * Need to create platform for Yagi antenna and see if the stepper motors can handle the weight of the antenna
+* Coaxial Loop Antenna Testing
+    * We received the SMA connector adapter
+    * Connected the coaxial loop antenna, adapter, and VNA together and recorded results
+    * Uploaded results on ADS to plot
+    * Both antennas acted like a short circuit with no real radiation pattern
+        * Coaxial Loop antenna is not functioning properly. Needs redesign.
+
+## March 24th, 2021
+    * Worked on Sprint 1 Presentation
+    * Updated Sprint Backlog
+
+## March 25th, 2021
+    * Presented Sprint 1 Presentation
