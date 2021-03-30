@@ -251,3 +251,13 @@ _Dr Butka RF Loop Antenna_
 
 ## March 25th, 2021
 * Presented Sprint 1 Presentation
+
+## March 30th, 2021
+* Sprint 2 retrospect
+    * Updated sprint backlog to account for system testing and antenna mounting
+    * Brainstormed ideas on how to design the yagi antenna mount
+    * Scheduled a time to get yagi antenna measurements to incorporate to the antenna mount design
+* Senior Design Class meeting
+    * Reviewed updated sprint backlog with Dr Liu
+* Customer Meeting:
+    * tbd
