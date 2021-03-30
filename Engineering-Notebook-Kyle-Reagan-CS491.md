@@ -68,5 +68,5 @@
 * * 45 mm from simulation
 * * 27 mm from theoretical equations
 
-3/27
-* Tried to brainstorm ways to mount yagi antenna to stepper motor
+3/30
+* Sprint meeting
