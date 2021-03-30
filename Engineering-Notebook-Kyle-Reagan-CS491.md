@@ -59,8 +59,14 @@
 * Package with cables for coax loop antenna arrived
 
 3/22
-* Worked with Sabrina to construct loop antennas
+* Worked with Sabrina to construct loop antennas from coax cables
 * Coax instead of SMA connectors on the cables, so adapters are necessary for testing
 
 3/23
 * Coax-SMA adapters arrived
+* Tested S11 of two coax loop antennas
+* * 45 mm from simulation
+* * 27 mm from theoretical equations
+
+3/27
+* Tried to brainstorm ways to mount yagi antenna to stepper motor
