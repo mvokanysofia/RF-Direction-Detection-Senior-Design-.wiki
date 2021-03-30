@@ -246,8 +246,8 @@ _Dr Butka RF Loop Antenna_
         * Coaxial Loop antenna is not functioning properly. Needs redesign.
 
 ## March 24th, 2021
-    * Worked on Sprint 1 Presentation
-    * Updated Sprint Backlog
+* Worked on Sprint 1 Presentation
+* Updated Sprint Backlog
 
 ## March 25th, 2021
-    * Presented Sprint 1 Presentation
+* Presented Sprint 1 Presentation
