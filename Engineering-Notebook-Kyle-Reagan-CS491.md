@@ -70,3 +70,6 @@
 
 3/30
 * Sprint meeting
+
+3/31
+* Designed the platform to connect yagi antenna to stepper motor
