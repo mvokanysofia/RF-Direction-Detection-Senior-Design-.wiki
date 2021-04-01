@@ -260,4 +260,9 @@ _Dr Butka RF Loop Antenna_
 * Senior Design Class meeting
     * Reviewed updated sprint backlog with Dr Liu
 * Customer Meeting:
-    * tbd
+    * Discussed plan of action for sprint 3 with customer
+
+## March 31st, 2021
+* Meet with Kyle to work on the 3d printing mount
+    * Brainstormed a plan for the mount
+    * found necessary nuts and bolts for the mount design
