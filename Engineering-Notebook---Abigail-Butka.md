@@ -150,3 +150,17 @@
 - set Error Control on to send more packets 
 - Tried modifying baud to be lower, meaning more packets sent, and bricked the radios
 - The Mission Planner method of modifying the radios is very convenient, but not well coded. The alternative is doing everything by hand, but it takes absolutely forever to do
+
+***
+3-31-2021
+- Modified freshly reflashed radios: 
+     - min/max freq. 915MHz/916MHz
+     - ECC on : doubles amount of data transmitted
+     - Num channels - 1
+     - Air Speed = 32 : half of default 
+     - Baud - realized that baud rate is serial rate, not inter-radio rate.
+
+***
+4-1-2021
+- Met up with Cassandra and Sofia before class to perform test of modified telemetry radios 
+- Goal is to make sure they work and see if they are sending packets frequently enough for our use
