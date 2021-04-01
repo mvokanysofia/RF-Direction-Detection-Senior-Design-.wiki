@@ -164,3 +164,12 @@
 4-1-2021
 - Met up with Cassandra and Sofia before class to perform test of modified telemetry radios 
 - Goal is to make sure they work and see if they are sending packets frequently enough for our use
+
+- Test was successful - criteria for success: Could we see the modified telemetry units with the SDR set at center frequency of 915MHz
+     - Could see signal when both telemetry units were plugged in, could not see a signal when both telemetry units were unplugged
+     - Issue: with Diamond antenna, not a lot of difference between pointing at and pointing 90 degrees away from telemetry units
+          - Potential Cause: Too close proximity to radios?/Reflections from buildings? 
+          - Approx. Dist from radios during testing: 15-20 ft, in middle of campus quad
+     - Packet rate - definitely more packets sent than before
+          - There was an almost observable time lag in the Simulink code that could have caused the issue
+          - We can continue to modify these radios if necessary
