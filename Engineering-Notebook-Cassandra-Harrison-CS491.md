@@ -23,3 +23,5 @@
 3/23/21: I quarantined all weekend waiting for my tests to return, I'm all clear and feeling good! I'll be doing some research into PCB/Loop antenna design to assist in the redesign. Sofia is still not feeling well so I'm hoping helping her with this will help take some load off her and help Kyle and Sabrina have good options.
 
 3/30/21: We had our Sprint 2 demo last Thursday (yay). Starting out the new sprint, I'm going to be helping Abby with software testing and brainstorming ways to find peaks.
+
+4/1/21: I met with Abby and Sofia to help with testing the telemetry radios with an antenna. The changes in signal strength when we changed the orientation between the antenna and the radios were very small if they did happen correctly at all. Its good we were able to do some testing, but we'll need to troubleshoot this.
