@@ -266,3 +266,8 @@ _Dr Butka RF Loop Antenna_
 * Meet with Kyle to work on the 3d printing mount
     * Brainstormed a plan for the mount
     * found necessary nuts and bolts for the mount design
+
+## April 2nd, 2021
+* Created Test Plan V2
+    * Changed all instances of loop antennna to Yagi antenna as needed
+    * Updated test status on the antenna requirements
