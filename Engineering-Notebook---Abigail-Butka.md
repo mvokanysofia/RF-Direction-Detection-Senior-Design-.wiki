@@ -173,3 +173,9 @@
      - Packet rate - definitely more packets sent than before
           - There was an almost observable time lag in the Simulink code that could have caused the issue
           - We can continue to modify these radios if necessary
+
+***
+4-3-2021
+- AGC was confirmed to be off
+- Changed gain from 25 to 0, and we were able to see a difference as we walked away from the radio, from -10 to -50 dB
+- This is likely due to the gain over-saturating the values. There may be a built-in maximum for the dB and it was pushing all other values up to that maximum, so we could not see a difference
