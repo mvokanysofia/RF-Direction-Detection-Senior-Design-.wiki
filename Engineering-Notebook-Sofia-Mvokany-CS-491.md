@@ -141,6 +141,13 @@ If we know all of the mutual impedances, we can calcutate the induced current an
 - Out of isolation. Updated the code issues and sprint backlog for this last sprint. 
 
 4/1/21
--Met with Cassandra and Abigail to test the telemetry radios outside in the courtyard to avoid signal bouncing off the walls of buildings. With the telemetry radios plugged into one laptop and the SDR on another one, we rotated the diamond antenna to face 90 degrees and 0 degrees from the radios. We were able to identify the signal properly but there is not much difference in the directionality. 
+- Met with Cassandra and Abigail to test the telemetry radios outside in the courtyard to avoid signal bouncing off the walls of buildings. With the telemetry radios plugged into one laptop and the SDR on another one, we rotated the diamond antenna to face 90 degrees and 0 degrees from the radios. We were able to identify the signal properly but there is not much difference in the directionality. 
 - took the SDR and telemetry radios from Abigail to recreate this test with the Yagi antenna tomorrow. 
+
+4/2/21
+- went to the wide lab to meet Justin who showed me how to operate the 3D printer
+- printed the platform but it didnt fit the stepper motor. I dont have SolidWorks on my computer so I have to wait for Kyle to send me the updated platform with the new dimensions 
+
+
+
 
