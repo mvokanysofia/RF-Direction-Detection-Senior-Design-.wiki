@@ -25,3 +25,5 @@
 3/30/21: We had our Sprint 2 demo last Thursday (yay). Starting out the new sprint, I'm going to be helping Abby with software testing and brainstorming ways to find peaks.
 
 4/1/21: I met with Abby and Sofia to help with testing the telemetry radios with an antenna. The changes in signal strength when we changed the orientation between the antenna and the radios were very small if they did happen correctly at all. Its good we were able to do some testing, but we'll need to troubleshoot this.
+
+4/6/21: We had a group meeting on Friday to go over the final tasks to wrap up the project. Most of the tasks don't need a lot of people involved so I'll probably stick to documentation this week.
