@@ -147,7 +147,7 @@ If we know all of the mutual impedances, we can calcutate the induced current an
 4/2/21
 - went to the wide lab to meet Justin who showed me how to operate the 3D printer
 - printed the platform but it didnt fit the stepper motor. I dont have SolidWorks on my computer so I have to wait for Kyle to send me the updated platform with the new dimensions 
-
+- tested the yagi antenna with the SDR. We will need an extension cord because the SMA cable on the antenna is too stiff. The Yagi antenna has a much better gain than the diamond antenna, we can see nicely where the signal is exchanged. 
 
 
 
