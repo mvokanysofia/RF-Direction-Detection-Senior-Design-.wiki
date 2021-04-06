@@ -73,3 +73,11 @@
 
 3/31
 * Designed the platform to connect yagi antenna to stepper motor
+
+4/2
+* The platform, when printed out did not have enough tolerance to fit
+* Antenna also very top-heavy, so motor base needed
+
+4/3
+* redesigned platform to allow for space to fit to motor
+* Designed base for motor to sit and hopefully not fall over
