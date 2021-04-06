@@ -269,5 +269,13 @@ _Dr Butka RF Loop Antenna_
 
 ## April 2nd, 2021
 * Created Test Plan V2
-    * Changed all instances of loop antennna to Yagi antenna as needed
+    * Changed all instances of loop antenna to Yagi antenna as needed
     * Updated test status on the antenna requirements
+
+## April 6th, 2021
+* Senior Design zoom meeting:
+    * Discussed Test plan update with team and Dr Liu
+        * Tested to be run on system are all on the test plan, and plans for testing have started
+* Customer Meeting:
+    * Updated customer on current status of the system testing
+        * Customer urged us to get started with full system testing as soon as we can
