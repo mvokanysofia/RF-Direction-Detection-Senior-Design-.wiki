@@ -149,5 +149,5 @@ If we know all of the mutual impedances, we can calcutate the induced current an
 - printed the platform but it didnt fit the stepper motor. I dont have SolidWorks on my computer so I have to wait for Kyle to send me the updated platform with the new dimensions 
 - tested the yagi antenna with the SDR. We will need an extension cord because the SMA cable on the antenna is too stiff. The Yagi antenna has a much better gain than the diamond antenna, we can see nicely where the signal is exchanged. 
 
-
-
+4/7/21
+- went in the WIDE lab to print out the platform. The bed was not leveled so it would not stick. I tried to calibrate it but there was no manual on how to do it precisely as it uses nodes that arent labeled. I played around with it for a while but could not get the bed to a point where it was printing properly. It looks leveled, but still scratches on one side.
