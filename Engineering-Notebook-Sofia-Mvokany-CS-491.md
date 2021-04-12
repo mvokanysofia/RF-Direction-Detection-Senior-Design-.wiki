@@ -151,3 +151,6 @@ If we know all of the mutual impedances, we can calcutate the induced current an
 
 4/7/21
 - went in the WIDE lab to print out the platform. The bed was not leveled so it would not stick. I tried to calibrate it but there was no manual on how to do it precisely as it uses nodes that arent labeled. I played around with it for a while but could not get the bed to a point where it was printing properly. It looks leveled, but still scratches on one side.
+
+4/8/21
+-printed the platform for the stepper motor. 
