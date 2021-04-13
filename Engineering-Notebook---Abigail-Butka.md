@@ -179,3 +179,10 @@
 - AGC was confirmed to be off
 - Changed gain from 25 to 0, and we were able to see a difference as we walked away from the radio, from -10 to -50 dB
 - This is likely due to the gain over-saturating the values. There may be a built-in maximum for the dB and it was pushing all other values up to that maximum, so we could not see a difference
+
+***
+4-13-2021
+- Simulink-Arduino comms has a built in library
+- Can simply send data to one of the Arduino's output ports and have the Arduino code repeatedly read the value
+
+- Further work: hook up to an Arduino and blink LED, Perform same test as before, when a certain gain is reached blink an LED, Perform same test as before, when the "highest" gain is reached blink an LED
