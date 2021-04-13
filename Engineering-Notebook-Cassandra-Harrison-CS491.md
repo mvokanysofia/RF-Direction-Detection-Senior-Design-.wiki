@@ -28,4 +28,6 @@
 
 4/6/21: We had a group meeting on Friday to go over the final tasks to wrap up the project. Most of the tasks don't need a lot of people involved so I'll probably stick to organizing documentation or jumping on some tests.
 
-4/13/21: We met as a team today to being talking about system integration. Helping to fix integration errors will be my focus going forward until the end of the project. Today I'll also focus on reviewing the two documents due tonight, makeing sure the formatting and the coherent flow is fine for the final submissions.
+4/8/21: We have our team meeting tomorrow to talk about the next steps. While the platform is being printed, there isn't much to do besides begin thinking about system integration.
+
+4/13/21: We met as a team today to being talking about system integration. Helping to fix integration errors will be my focus going forward until the end of the project. Today I'll also focus on reviewing the two documents due tonight, making sure the formatting and the coherent flow is fine for the final submissions.
