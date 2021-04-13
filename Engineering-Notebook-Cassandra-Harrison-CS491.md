@@ -27,3 +27,5 @@
 4/1/21: I met with Abby and Sofia to help with testing the telemetry radios with an antenna. The changes in signal strength when we changed the orientation between the antenna and the radios were very small if they did happen correctly at all. Its good we were able to do some testing, but we'll need to troubleshoot this.
 
 4/6/21: We had a group meeting on Friday to go over the final tasks to wrap up the project. Most of the tasks don't need a lot of people involved so I'll probably stick to organizing documentation or jumping on some tests.
+
+4/13/21: We met as a team today to being talking about system integration. Helping to fix integration errors will be my focus going forward until the end of the project. Today I'll also focus on reviewing the two documents due tonight, makeing sure the formatting and the coherent flow is fine for the final submissions.
