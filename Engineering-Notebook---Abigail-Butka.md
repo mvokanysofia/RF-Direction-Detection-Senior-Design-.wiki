@@ -186,3 +186,11 @@
 - Can simply send data to one of the Arduino's output ports and have the Arduino code repeatedly read the value
 
 - Further work: hook up to an Arduino and blink LED, Perform same test as before, when a certain gain is reached blink an LED, Perform same test as before, when the "highest" gain is reached blink an LED
+
+***
+4-14-2021
+- Met up with team to work on system integration
+- Confirmed Simulink can send the Arduino updates over Serial 
+     - Just have to make sure the Arduino doesn't utilize the Serial link, otherwise Simulink cannot send data.
+- Assisted in making sure the Arduino could still control the Stepper Motor
+- Helped everyone else out as needed during the physical portions of integration
