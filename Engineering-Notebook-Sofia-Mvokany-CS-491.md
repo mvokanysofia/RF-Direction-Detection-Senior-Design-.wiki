@@ -156,6 +156,7 @@ If we know all of the mutual impedances, we can calcutate the induced current an
 - printed the platform for the stepper motor. 
 
 4/13/21
+- met with the team to integrate the system 
 - integrated the 3D printed platform with the stepper motor. 
 - screwed the antenna on the platform as well.
 
