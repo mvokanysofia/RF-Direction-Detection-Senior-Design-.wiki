@@ -31,3 +31,5 @@
 4/8/21: We have our team meeting tomorrow to talk about the next steps. While the platform is being printed, there isn't much to do besides begin thinking about system integration.
 
 4/13/21: We met as a team today to being talking about system integration. Helping to fix integration errors will be my focus going forward until the end of the project. Today I'll also focus on reviewing the two documents due tonight, making sure the formatting and the coherent flow is fine for the final submissions.
+
+4/15/21: We met this week to begin integrating the system, I brought tools to help fix the platform to motor connection. I went over the SDD and SDS to fix grammar, formatting and update some of the old antenna information to correlate with the new yagi antenna.
