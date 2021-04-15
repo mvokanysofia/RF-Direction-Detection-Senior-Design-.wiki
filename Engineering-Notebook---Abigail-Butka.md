@@ -194,3 +194,4 @@
      - Just have to make sure the Arduino doesn't utilize the Serial link, otherwise Simulink cannot send data.
 - Assisted in making sure the Arduino could still control the Stepper Motor
 - Helped everyone else out as needed during the physical portions of integration
+- FINAL THINGS TO DO: Set up code to identify when a peak has been reached, then send an update to Arduino saying the highest gain has been reached
