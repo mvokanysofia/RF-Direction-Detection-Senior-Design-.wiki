@@ -279,3 +279,13 @@ _Dr Butka RF Loop Antenna_
 * Customer Meeting:
     * Updated customer on current status of the system testing
         * Customer urged us to get started with full system testing as soon as we can
+
+## April 15th, 2021
+* System Testing:
+    * Mounted Yagi Antenna onto 3D mount and stepper motor
+        * 3D mount hole for stepper motor was too small
+            * Manually made hole bigger
+        * Yagi antenna was tipping over to one end
+            * added weights from screws and old mounts to try and balance the system out 
+        * Stepper motor was rotating instead of yagi antenna
+            * Need to design something to keep the stepper motor in place
