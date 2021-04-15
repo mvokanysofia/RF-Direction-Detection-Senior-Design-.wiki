@@ -81,3 +81,12 @@
 4/3
 * redesigned platform to allow for space to fit to motor
 * Designed base for motor to sit and hopefully not fall over
+
+4/13
+* Team met up for hardware integration
+* Ran into issues where CNC shield didn't have power to turn motor
+* Had to get adapter to connect plug to CNC shield
+* Had to file inside of mount holes to fit motor and screws
+* Antenna successfully attached to mount and motor and it spins
+* Need to get extension coax cable and ensure no obstruction
+* Need platform so motor will not spin instead of antenna
