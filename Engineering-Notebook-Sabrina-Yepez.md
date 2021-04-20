@@ -289,3 +289,15 @@ _Dr Butka RF Loop Antenna_
             * added weights from screws and old mounts to try and balance the system out 
         * Stepper motor was rotating instead of yagi antenna
             * Need to design something to keep the stepper motor in place
+
+## April 16th, 2021
+* Team meeting:
+    * Discussed plan for mounting the Yagi antenna
+    * Scheduled meeting on Sunday to work on mounting the entire system to a wooden base
+
+## April 18th, 2021
+* System Testing:
+    * Mounted stepper motor onto a wooden base plate
+        * Stepper Motor was held in place sturdily 
+    * Hardware has been successfully tested and mounted to system
+    * Few software functionalists left to implement and test
