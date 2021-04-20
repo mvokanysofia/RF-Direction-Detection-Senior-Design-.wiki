@@ -160,4 +160,12 @@ If we know all of the mutual impedances, we can calcutate the induced current an
 - integrated the 3D printed platform with the stepper motor. 
 - screwed the antenna on the platform as well.
 
+4/18/21
+- met with the team in the wide lab for the system integration. We stuck the stepper motor and Arduino to a piece of wood to keep the whole system together. 
+- tested the rotation of the system
+- tested the Yagi antenna directionality and how well it received the signal depending on the angle of the antenna. We were able to observe a change when the antenna was fully facing away compared to towards the telemetry radios and we can see the signal decreasing while the angle changes as well. 
+- discussed the idea of shifting the code to Matlab as Simulink is hard to work with to output the position at which the signal was the strongest for our DOA. 
+
+4/20/21
+- updated the test plan
 
