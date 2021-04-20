@@ -297,7 +297,7 @@ _Dr Butka RF Loop Antenna_
 
 ## April 18th, 2021
 * System Testing:
-    * Mounted stepper motor onto a wooden base plate
+    * Mounted stepper motor onto a wooden base plate with double sided tape
         * Stepper Motor was held in place sturdily 
     * Hardware has been successfully tested and mounted to system
     * Few software functionalists left to implement and test
