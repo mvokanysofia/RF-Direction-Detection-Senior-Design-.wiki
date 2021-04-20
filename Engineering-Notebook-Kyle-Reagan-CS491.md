@@ -90,3 +90,8 @@
 * Antenna successfully attached to mount and motor and it spins
 * Need to get extension coax cable and ensure no obstruction
 * Need platform so motor will not spin instead of antenna
+
+4/18
+* Met with team to set up motor and antenna
+* Went to home depot to get piece of wood to connect motor to
+* Used double-sided tape to connect motor to wood
