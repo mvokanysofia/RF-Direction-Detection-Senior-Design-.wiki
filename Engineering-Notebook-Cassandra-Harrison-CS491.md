@@ -32,6 +32,8 @@
 
 4/13/21: We met as a team today to being talking about system integration. Helping to fix integration errors will be my focus going forward until the end of the project. Today I'll also focus on reviewing the two documents due tonight, making sure the formatting and the coherent flow is fine for the final submissions.
 
-4/15/21: We met this week to begin integrating the system, I brought tools to help fix the platform to motor connection. I went over the SDD and SDS to fix grammar, formatting and update some of the old antenna information to correlate with the new yagi antenna.
+4/15/21: We met this week to begin integrating the system, I brought tools to help fix the platform to motor connection. I went over the SDD and SDS to fix grammar, formatting and update some of the old antenna information to correlate with the new Yagi antenna.
 
-4/20/21: We met as a team on friday to continue system integration but realized we needed to have an additional meeting where we can meet longer and bring materials to help integrate. Sunday We met at the RF-lab and now have an integrated prototype. The last large focus is some software changes. Glad to see the project shaping up well!
+4/20/21: We met as a team on Friday to continue system integration but realized we needed to have an additional meeting where we can meet longer and bring materials to help integrate. Sunday We met at the RF-lab and now have an integrated prototype. The last large focus is some software changes. Glad to see the project shaping up well!
+
+4/22/21: We're meeting today as a team to continue system integration. I'm going to help prepare the IEEE presentation today as well.
