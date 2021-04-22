@@ -195,3 +195,17 @@
 - Assisted in making sure the Arduino could still control the Stepper Motor
 - Helped everyone else out as needed during the physical portions of integration
 - FINAL THINGS TO DO: Set up code to identify when a peak has been reached, then send an update to Arduino saying the highest gain has been reached
+
+***
+4-18-2021
+- Met with team to perform physical system integration
+- Assisted with testing the stepper motor movement with Yagi antenna attached using Arduino and Simulink to read RTL-SDR
+
+***
+4-20-2021
+- Met with Dr. Butka to discuss methods of implementing the software portion in MATLAB
+- Solution:
+     - Arduino moves the stepper motor in 10 degree increments
+     - At each stop, the Arduino requests MATLAB over serial to provide an average gain over 0.5s
+     - MATLAB reads the RTL-SDR over 0.5s and then provides the Arduino the average gain
+     - The Arduino keeps track of the average gain at each increment and when done with the sweep points the antenna towards the highest gain
