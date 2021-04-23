@@ -209,3 +209,13 @@
      - At each stop, the Arduino requests MATLAB over serial to provide an average gain over 0.5s
      - MATLAB reads the RTL-SDR over 0.5s and then provides the Arduino the average gain
      - The Arduino keeps track of the average gain at each increment and when done with the sweep points the antenna towards the highest gain
+
+***
+4-22-2021
+- Met with team to create presentation for IEEE Daytona chapter meeting
+- Created a nice video showcasing the simulated drone, Yagi antenna, and Simulink gain output
+
+*** 
+4-23-2021
+- Decided on no team meeting today since we met up yesterday
+- All that is left is software, plan is to get software done over this weekend and meet up on Tuesday to create the final video demo
