@@ -37,3 +37,5 @@
 4/20/21: We met as a team on Friday to continue system integration but realized we needed to have an additional meeting where we can meet longer and bring materials to help integrate. Sunday We met at the RF-lab and now have an integrated prototype. The last large focus is some software changes. Glad to see the project shaping up well!
 
 4/22/21: We're meeting today as a team to continue system integration. I'm going to help prepare the IEEE presentation today as well.
+
+4/27/21: We met today to wrap up system integration and film for the final demo Thursday.  
