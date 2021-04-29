@@ -169,6 +169,11 @@ If we know all of the mutual impedances, we can calcutate the induced current an
 4/20/21
 - updated the test plan
 
-2/22/21 
+4/22/21 
 - worked on the IEEE presentation 
 - met the team for further testing 
+
+4/27/21
+- met with the team for the final test and adjustments. Full system integration and shoot of the final demo video. 
+- worked on the final sprint demo presentation 
+
