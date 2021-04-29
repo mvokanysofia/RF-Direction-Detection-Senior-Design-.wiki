@@ -95,3 +95,12 @@
 * Met with team to set up motor and antenna
 * Went to home depot to get piece of wood to connect motor to
 * Used double-sided tape to connect motor to wood
+
+4/22
+* Finished presentation
+* Gave IEEE presentation
+
+4/26
+* Met with group to update software
+* Updated PowerPoint from IEEE for senior design
+* Record updated video
